@@ -1,0 +1,23 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-11-28",
+  "weekday": "saturday",
+  "publish_mode": "text",
+  "source": "The Guardian",
+  "title": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn",
+  "article_url": "https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement",
+  "article_published_at": "2026-11-28T12:00:39.000Z",
+  "relevance_score": 14,
+  "content_key": "weekly-news-the-guardian-deal-with-epstein-lawyer-and-accountant-could-block-victims-other-claim",
+  "headline": "Whistleblower-related reporting from The Guardian",
+  "subtext": "The Guardian reports: Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn",
+  "social": {
+    "bluesky": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn.\n\nRead the article from The Guardian\nhttps://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn.\n\nConcern that settlement to resolve suit against pair may stymie legal claims that involve child sexual abuse material As the clock ticks toward final settlement for a sex-trafficking-related lawsuit against Jeffrey...\n\nRead the article from The Guardian\nhttps://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement\n\nGive sources a safer way to make first contact. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn.\n\nWins matter when reporting leads to protection or repair.\n\nRead the article from The Guardian\nhttps://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
