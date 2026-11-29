@@ -1,0 +1,23 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-11-29",
+  "weekday": "sunday",
+  "publish_mode": "text",
+  "source": "The Guardian",
+  "title": "Momentous decision looms after judges call for Netanyahu charges to be dropped",
+  "article_url": "https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges",
+  "article_published_at": "2026-11-27T10:48:29.000Z",
+  "relevance_score": 10,
+  "content_key": "weekly-news-the-guardian-momentous-decision-looms-after-judges-call-for-netanyahu-charges-to-be-",
+  "headline": "Whistleblower-related reporting from The Guardian",
+  "subtext": "The Guardian reports: Momentous decision looms after judges call for Netanyahu charges to be dropped",
+  "social": {
+    "bluesky": "Momentous decision looms after judges call for Netanyahu charges to be dropped.\n\nRead the article from The Guardian\nhttps://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Momentous decision looms after judges call for Netanyahu charges to be dropped.\n\nDropping of corruption charges against Israeli PM after unusual intervention could set damaging precedent The Israeli judges presiding over Benjamin Netanyahu’s corruption trial have called on prosecutors to end...\n\nRead the article from The Guardian\nhttps://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges\n\nGive sources a safer way to make first contact. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Momentous decision looms after judges call for Netanyahu charges to be dropped.\n\nAccountability reporting needs a safe enough way to make contact.\n\nRead the article from The Guardian\nhttps://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
