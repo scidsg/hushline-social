@@ -1,0 +1,23 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-11-30",
+  "weekday": "monday",
+  "publish_mode": "text",
+  "source": "CBS News",
+  "title": "Iran threatens to inflict \"greatest economic crisis\" of century",
+  "article_url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+  "article_published_at": "2026-11-30T13:53:32.000Z",
+  "relevance_score": 9,
+  "content_key": "weekly-news-cbs-news-iran-threatens-to-inflict-greatest-economic-crisis-of-century",
+  "headline": "Whistleblower-related reporting from CBS News",
+  "subtext": "CBS News reports: Iran threatens to inflict \"greatest economic crisis\" of century",
+  "social": {
+    "bluesky": "Iran threatens to inflict \"greatest economic crisis\" of century.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Iran threatens to inflict \"greatest economic crisis\" of century.\n\nA top Iranian security official has threatened retaliation for any new U.S. strikes that he says would financially impact every American family.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/\n\nGive sources a safer way to make first contact. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Iran threatens to inflict \"greatest economic crisis\" of century.\n\nRetaliation is why safer first contact matters.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}

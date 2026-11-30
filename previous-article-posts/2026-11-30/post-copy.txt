@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-11-30
+Publish mode: text
+Source: CBS News
+Article URL: https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/
+Content key: weekly-news-cbs-news-iran-threatens-to-inflict-greatest-economic-crisis-of-century
+Headline: Whistleblower-related reporting from CBS News
+Subtext: CBS News reports: Iran threatens to inflict "greatest economic crisis" of century
+
+Social post copy
+
+LinkedIn (410/3000)
+Iran threatens to inflict "greatest economic crisis" of century.
+
+A top Iranian security official has threatened retaliation for any new U.S. strikes that he says would financially impact every American family.
+
+Read the article from CBS News
+https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/
+
+Give sources a safer way to make first contact. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (265/500)
+Iran threatens to inflict "greatest economic crisis" of century.
+
+Retaliation is why safer first contact matters.
+
+Read the article from CBS News
+https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (216/300)
+Iran threatens to inflict "greatest economic crisis" of century.
+
+Read the article from CBS News
+https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/
+
+Sign up for Hush Line at https://hushline.app.
