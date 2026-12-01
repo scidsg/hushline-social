@@ -1,0 +1,23 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-01",
+  "weekday": "tuesday",
+  "publish_mode": "text",
+  "source": "BBC News",
+  "title": "Whistleblower says deaths at Aberdeen hospital are 'tip of the iceberg'",
+  "article_url": "https://www.bbc.co.uk/news/articles/cv5y1983e09lo?at_medium=RSS&at_campaign=rss",
+  "article_published_at": "2026-12-01T15:24:58.000Z",
+  "relevance_score": 14,
+  "content_key": "weekly-news-bbc-news-whistleblower-says-deaths-at-aberdeen-hospital-are-tip-of-the-iceberg",
+  "headline": "Whistleblower-related reporting from BBC News",
+  "subtext": "BBC News reports: Whistleblower says deaths at Aberdeen hospital are 'tip of the iceberg'",
+  "social": {
+    "bluesky": "A whistleblower says deaths at Aberdeen hospital are 'tip of the iceberg'.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/cv5y1983e09lo?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "A whistleblower says deaths at Aberdeen hospital are 'tip of the iceberg'.\n\nThe surgeon who raised concerns about NHS Grampian says there has been a \"reckless disregard for patient deaths\".\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/cv5y1983e09lo?at_medium=RSS&at_campaign=rss\n\nGive sources a safer way to make first contact. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "A whistleblower says deaths at Aberdeen hospital are 'tip of the iceberg'.\n\nAccountability reporting needs a safe enough way to make contact.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/cv5y1983e09lo?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
