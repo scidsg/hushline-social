@@ -1,0 +1,45 @@
+Slot: wednesday
+Planned date: 2026-12-02
+Template: hushline-daily-desktop-template.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/guest/guest-directory-verified-desktop-light-fold.png
+Content key: guest-directory-verified
+Headline: Check the recipient before you make first contact
+Subtext: Choose the kind of recipient you need, read the profile, and decide whether that person fits what you need.
+
+Image alt text
+Light-mode Hush Line social graphic titled “Check the recipient before you make first contact.” Beside the checklist, a desktop screenshot of the public Directory shows the Verified, Attorneys, and Journalists tabs, the Search verified users field, an explanation that Verified account owners have confirmed their identities with Hush Line staff, and a recipient card with a View Profile link. The graphic supports checking a recipient’s identity and profile before sending a first message.
+
+Social post copy
+
+LinkedIn (617/3000)
+Before you write a first message, make sure you have the right recipient.
+
+Use this Hush Line checklist:
+
+1. Choose the kind of recipient you need, such as an attorney or journalist.
+2. Open the profile and read how the person describes their work.
+3. Check whether the name, role, and contact purpose match who you meant to reach.
+4. Treat the Verified label as an identity check, then decide whether the profile fits your needs.
+5. Leave out personal details that are not needed for first contact.
+
+You do not need an account to send a message. Choose the person first, then write the first message for that person.
+
+Mastodon (464/500)
+Before you write a first message, make sure you have the right recipient.
+
+Hush Line checklist:
+1. Choose the kind of recipient you need.
+2. Open the profile and read how the person describes their work.
+3. Treat Verified as an identity check, then decide whether the profile fits your needs.
+4. Leave out details that are not needed for first contact.
+
+You do not need an account to send a message. Choose the person first, then write the message for that person.
+
+Bluesky (295/300)
+Before first contact, check the recipient:
+1. Choose the role you need.
+2. Read the profile.
+3. Treat Verified as an identity check, then decide whether the person fits.
+4. Leave out details that are not needed yet.
+
+You do not need an account to send. Choose the person, then write the message.

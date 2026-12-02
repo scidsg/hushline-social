@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-02",
+  "post": {
+    "slot": "wednesday",
+    "planned_date": "2026-12-02",
+    "screenshot_file": "guest/guest-directory-verified-desktop-light-fold.png",
+    "content_key": "guest-directory-verified",
+    "content_format": "source_safety_checklist",
+    "headline": "Check the recipient before you make first contact",
+    "subtext": "Choose the kind of recipient you need, read the profile, and decide whether that person fits what you need.",
+    "image_alt_text": "Light-mode Hush Line social graphic titled “Check the recipient before you make first contact.” Beside the checklist, a desktop screenshot of the public Directory shows the Verified, Attorneys, and Journalists tabs, the Search verified users field, an explanation that Verified account owners have confirmed their identities with Hush Line staff, and a recipient card with a View Profile link. The graphic supports checking a recipient’s identity and profile before sending a first message.",
+    "social": {
+      "bluesky": "Before first contact, check the recipient:\n1. Choose the role you need.\n2. Read the profile.\n3. Treat Verified as an identity check, then decide whether the person fits.\n4. Leave out details that are not needed yet.\n\nYou do not need an account to send. Choose the person, then write the message.",
+      "linkedin": "Before you write a first message, make sure you have the right recipient.\n\nUse this Hush Line checklist:\n\n1. Choose the kind of recipient you need, such as an attorney or journalist.\n2. Open the profile and read how the person describes their work.\n3. Check whether the name, role, and contact purpose match who you meant to reach.\n4. Treat the Verified label as an identity check, then decide whether the profile fits your needs.\n5. Leave out personal details that are not needed for first contact.\n\nYou do not need an account to send a message. Choose the person first, then write the first message for that person.",
+      "mastodon": "Before you write a first message, make sure you have the right recipient.\n\nHush Line checklist:\n1. Choose the kind of recipient you need.\n2. Open the profile and read how the person describes their work.\n3. Treat Verified as an identity check, then decide whether the profile fits your needs.\n4. Leave out details that are not needed for first contact.\n\nYou do not need an account to send a message. Choose the person first, then write the message for that person."
+    },
+    "rationale": "The only candidate is a documented cooldown fallback. This checklist takes a fresh angle from earlier Directory posts about the meaning of Verified and keeping tip details out of search: it helps a source assess recipient fit before first contact. The copy uses the visible Directory tabs, profile information, and Verified label as practical decision points, while the closing gives a new recipient-first action.",
+    "source_pr_numbers": [],
+    "audience_scope": "public",
+    "concept_key": "directory-verified",
+    "copy_brief": "Write for sources and public users evaluating or using Hush Line.",
+    "editorial_intent": {
+      "audience_scope": "public",
+      "content_format": "source_safety_checklist",
+      "content_format_label": "Source safety checklist",
+      "label": "Public sources and visitors",
+      "reader_need": "Help someone decide whether Hush Line is the right place to make safe first contact or find a trusted recipient.",
+      "visual_role": "supporting_screenshot"
+    },
+    "matched_pull_requests": [
+      {
+        "merged_at": "2026-10-10T20:51:13Z",
+        "number": 2472,
+        "title": "Confirm only verified digest-pinned production release runs"
+      },
+      {
+        "merged_at": "2026-10-09T04:40:15Z",
+        "number": 2468,
+        "title": "Pin Single Tenant deployments to verified release images"
+      }
+    ],
+    "screen_key": "directory-index",
+    "template_name": "hushline-daily-desktop-template.html",
+    "theme": "light",
+    "title": "Directory - Verified",
+    "topic_family": "directory",
+    "visual_selection_reason": "Selected screenshots only after choosing the Public sources and visitors editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+    "viewport": "desktop"
+  },
+  "summary": "A source-safety checklist for choosing the right Hush Line recipient before writing a first message.",
+  "critic": {
+    "blocked": false,
+    "criteria": [
+      {
+        "id": "topic_freshness",
+        "label": "Topic freshness",
+        "max_score": 2,
+        "rationale": "Topic family directory is fresh against the recent archive.",
+        "score": 2
+      },
+      {
+        "id": "hook_freshness",
+        "label": "Hook freshness",
+        "max_score": 2,
+        "rationale": "Opening hook is distinct from recent archive hooks.",
+        "score": 2
+      },
+      {
+        "id": "format_novelty",
+        "label": "Format novelty",
+        "max_score": 2,
+        "rationale": "Format source_safety_checklist is not overused in the recent archive.",
+        "score": 2
+      },
+      {
+        "id": "audience_specificity",
+        "label": "Audience specificity",
+        "max_score": 2,
+        "rationale": "Copy contains 4 signal(s) for public.",
+        "score": 2
+      },
+      {
+        "id": "concrete_reader_value",
+        "label": "Concrete reader value",
+        "max_score": 2,
+        "rationale": "Copy gives 5 concrete action/value signal(s).",
+        "score": 2
+      },
+      {
+        "id": "hushline_relevance",
+        "label": "Hush Line relevance",
+        "max_score": 2,
+        "rationale": "Copy is tied to Hush Line or a concrete Hush Line surface.",
+        "score": 2
+      },
+      {
+        "id": "cta_freshness",
+        "label": "CTA freshness",
+        "max_score": 2,
+        "rationale": "CTA pattern is fresh against the configured CTA cooldown.",
+        "score": 2
+      },
+      {
+        "id": "safety_compliance",
+        "label": "Safety and compliance",
+        "max_score": 2,
+        "rationale": "Copy avoids unsupported safety, anonymity, and recency claims.",
+        "score": 2
+      }
+    ],
+    "failed_criteria": [],
+    "max_score": 16,
+    "passed": true,
+    "rationale": "Topic freshness: Topic family directory is fresh against the recent archive. Hook freshness: Opening hook is distinct from recent archive hooks. Format novelty: Format source_safety_checklist is not overused in the recent archive. Audience specificity: Copy contains 4 signal(s) for public. Concrete reader value: Copy gives 5 concrete action/value signal(s). Hush Line relevance: Copy is tied to Hush Line or a concrete Hush Line surface. CTA freshness: CTA pattern is fresh against the configured CTA cooldown. Safety and compliance: Copy avoids unsupported safety, anonymity, and recency claims.",
+    "score": 16,
+    "threshold": 12
+  }
+}
