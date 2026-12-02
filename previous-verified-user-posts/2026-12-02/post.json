@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "display_name": "Cybersecurity for the Muckrakers",
+  "editorial_format_label": "What this recipient covers",
+  "headline": "Cybersecurity for the Muckrakers",
+  "image_alt_text": "A social card featuring verified Hush Line user Cybersecurity for the Muckrakers, their bio, their tip line URL, and a QR code that links to the same URL.",
+  "opening_line": "What this recipient covers:",
+  "planned_date": "2026-12-02",
+  "primary_username": "mucksec",
+  "qr_code_file": "verified-user-qr.png",
+  "social": {
+    "bluesky": "What this recipient covers:\n\nCybersecurity for the Muckrakers covers security events affecting journalists and the organizations that support their work.\n\nSend a tip to Cybersecurity for the Muckrakers: https://tips.hushline.app/to/mucksec",
+    "linkedin": "What this recipient covers:\n\nCybersecurity for the Muckrakers covers security events affecting journalists and the organizations that support their work. The channel is for initial contact requests, assistance, and information about potential risks.\n\nTo send a tip to Cybersecurity for the Muckrakers, go to https://tips.hushline.app/to/mucksec.",
+    "mastodon": "What this recipient covers:\n\nCybersecurity for the Muckrakers covers security events affecting journalists and organizations that support their work. The channel is for initial contact, assistance, and information about potential risks.\n\nTo send a tip to Cybersecurity for the Muckrakers, visit https://tips.hushline.app/to/mucksec."
+  },
+  "slot": "verified-user-weekly",
+  "source": "https://tips.hushline.app/directory/users.json",
+  "subtext": "mucksec.org focuses on the security events affecting journalists and the organizations that support their work. This communications channel should be used for initial contact requests, assistance, and information regarding potential risks.",
+  "user_link": "https://tips.hushline.app/to/mucksec",
+  "user_url": "https://tips.hushline.app/to/mucksec",
+  "verified_user_format": "what_this_recipient_covers"
+}

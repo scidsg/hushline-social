@@ -1,0 +1,36 @@
+Slot: verified-user-weekly
+Planned date: 2026-12-02
+Verified user: @mucksec
+User link: https://tips.hushline.app/to/mucksec
+Source: https://tips.hushline.app/directory/users.json
+Editorial format: What this recipient covers (what_this_recipient_covers)
+Opening line: What this recipient covers:
+Headline: Cybersecurity for the Muckrakers
+Subtext: mucksec.org focuses on the security events affecting journalists and the organizations that support their work. This communications channel should be used for initial contact requests, assistance, and information regarding potential risks.
+
+Image alt text
+A social card featuring verified Hush Line user Cybersecurity for the Muckrakers, their bio, their tip line URL, and a QR code that links to the same URL.
+
+Social post copy
+
+LinkedIn (345/3000)
+What this recipient covers:
+
+Cybersecurity for the Muckrakers covers security events affecting journalists and the organizations that support their work. The channel is for initial contact requests, assistance, and information about potential risks.
+
+To send a tip to Cybersecurity for the Muckrakers, go to https://tips.hushline.app/to/mucksec.
+
+Mastodon (332/500)
+What this recipient covers:
+
+Cybersecurity for the Muckrakers covers security events affecting journalists and organizations that support their work. The channel is for initial contact, assistance, and information about potential risks.
+
+To send a tip to Cybersecurity for the Muckrakers, visit https://tips.hushline.app/to/mucksec.
+
+Bluesky (239/300)
+What this recipient covers:
+
+Cybersecurity for the Muckrakers covers security events affecting journalists and the organizations that support their work.
+
+Send a tip to Cybersecurity for the Muckrakers: https://tips.hushline.app/to/mucksec
+
