@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-02
+Publish mode: text
+Source: BBC News
+Article URL: https://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss
+Content key: weekly-news-bbc-news-avoidable-deaths-still-happening-in-overwhelmed-nhs-grampian-hospitals-msps
+Headline: Whistleblower-related reporting from BBC News
+Subtext: BBC News reports: Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told
+
+Social post copy
+
+LinkedIn (399/3000)
+Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told.
+
+While MSPs heard of dangerous conditions, one former surgeon took aim at a fellow whistleblower.
+
+Read the article from BBC News
+https://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss
+
+Make your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (311/500)
+Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told.
+
+Accountability reporting needs a safe enough way to make contact.
+
+Read the article from BBC News
+https://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (244/300)
+Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told.
+
+Read the article from BBC News
+https://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss
+
+Sign up for Hush Line at https://hushline.app.

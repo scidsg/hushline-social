@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-02",
+  "weekday": "wednesday",
+  "publish_mode": "text",
+  "source": "BBC News",
+  "title": "Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told",
+  "article_url": "https://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss",
+  "article_description": "While MSPs heard of dangerous conditions, one former surgeon took aim at a fellow whistleblower.",
+  "article_image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ec0/live/417a5490-ee4b-11f1-a094-5fdc692f3e33.jpg",
+  "article_published_at": "2026-12-02T13:50:13.000Z",
+  "relevance_score": 14,
+  "article_angle": "accountability",
+  "content_key": "weekly-news-bbc-news-avoidable-deaths-still-happening-in-overwhelmed-nhs-grampian-hospitals-msps",
+  "headline": "Whistleblower-related reporting from BBC News",
+  "subtext": "BBC News reports: Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told",
+  "social": {
+    "bluesky": "Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told.\n\nWhile MSPs heard of dangerous conditions, one former surgeon took aim at a fellow whistleblower.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss\n\nMake your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told.\n\nAccountability reporting needs a safe enough way to make contact.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
