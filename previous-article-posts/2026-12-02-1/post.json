@@ -1,0 +1,18 @@
+{
+  "slot": "manual-news-article",
+  "planned_date": "2026-12-02",
+  "weekday": "wednesday",
+  "publish_mode": "text",
+  "source": "TIME",
+  "title": "Employees Say OpenAI and Google DeepMind Are Hiding Dangers From the Public",
+  "article_url": "https://time.com/6985504/openai-google-deepmind-employees-letter/",
+  "article_published_at": "2024-06-04T17:29:42Z",
+  "article_description": "A June 2024 report on AI employees calling for protections when raising safety concerns.",
+  "article_image_url": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4e1d0b3f5ac0da33/698a5786db2987370126bba3/GettyImages-2155035826.jpg?auto=webp&branch=production&crop=3%3A2&quality=75&width=1200",
+  "social": {
+    "linkedin": "People who see AI risks firsthand need a safe way to speak up.\n\nRevisiting TIME’s June 2024 report on current and former OpenAI and Google DeepMind employees calling for stronger protections for raising safety concerns.\n\nAt Hush Line, we believe confidential reporting channels must go hand in hand with a culture that listens and protects people from retaliation.\n\nThanks to Balaji Ramamurthy, a member of our board of advisors, for originally sharing this.\n\nhttps://time.com/6985504/openai-google-deepmind-employees-letter/",
+    "mastodon": "AI safety depends on people being able to speak up without retaliation.\n\nRevisiting TIME’s June 2024 reporting on AI employees calling for whistleblower protections. Confidential reporting channels and a culture that listens both matter.\n\nThanks to Balaji Ramamurthy, a member of our board of advisors, for originally sharing this.\n\nhttps://time.com/6985504/openai-google-deepmind-employees-letter/",
+    "bluesky": "AI workers need to speak up safely. Revisiting TIME’s June 2024 report on whistleblower protections.\n\nThanks to Balaji Ramamurthy of our board of advisors for originally sharing.\n\nhttps://time.com/6985504/openai-google-deepmind-employees-letter/"
+  },
+  "rationale": "User-requested article share with thanks to board advisor Balaji Ramamurthy; explicitly identifies original reporting date."
+}
