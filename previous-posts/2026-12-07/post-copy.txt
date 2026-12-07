@@ -1,0 +1,31 @@
+Slot: monday
+Planned date: 2026-12-07
+Template: hushline-daily-desktop-template.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/artvandelay/auth-artvandelay-settings-replies-desktop-light-fold.png
+Content key: auth-artvandelay-settings-replies
+Headline: Give senders a place to check without asking for email
+Subtext: Message Statuses appear at the sender’s temporary address, so a team can share the next step without collecting an email address.
+
+Image alt text
+Light-mode Hush Line social graphic titled “Give senders a place to check without asking for email.” Beside the headline is the Settings > Message Statuses screen. The page explains that senders receive a temporary address to view message status and shows the Waiting Status Text field with a received-message note, a 24–72 hour reply window, and the Update Reply Text button.
+
+Social post copy
+
+LinkedIn (608/3000)
+An intake update should not require a source to share an email address.
+
+When a message arrives in Hush Line, the sender gets a temporary address where they can check its status. Recipients and staff write the Waiting text in Settings > Message Statuses. That text can confirm receipt and explain what to do next.
+
+This design keeps routine guidance on the status page instead of making an email address the price of an update. It also gives staff one shared message to maintain.
+
+Review the Waiting text with your intake team. Keep it useful to any sender, and put the next step where they can return to it.
+
+Mastodon (413/500)
+An intake update should not require a source to share an email address.
+
+Hush Line gives the sender a temporary address where they can check message status. Recipients and staff set the Waiting text in Message Statuses, using one reusable note to confirm receipt and explain the next step.
+
+Review that text with your intake team. Keep it suitable for any sender and put the next step where they can return to it.
+
+Bluesky (276/300)
+A source should not need to share an email address just to see what happens next. Hush Line gives senders a temporary address for message status. Recipients and staff can set one Waiting note that confirms receipt and explains the next step. Review yours with the intake team.

@@ -1,0 +1,36 @@
+{
+  "content_key": "auth-artvandelay-settings-replies",
+  "content_format": "design_principle",
+  "headline": "Give senders a place to check without asking for email",
+  "image_alt_text": "Light-mode Hush Line social graphic titled “Give senders a place to check without asking for email.” Beside the headline is the Settings > Message Statuses screen. The page explains that senders receive a temporary address to view message status and shows the Waiting Status Text field with a received-message note, a 24–72 hour reply window, and the Update Reply Text button.",
+  "planned_date": "2026-12-07",
+  "rationale": "The higher-ranked Message Statuses candidate supports a privacy-focused design principle for a repeatable recipient workflow: routine status updates can stay on the sender’s temporary page instead of requiring an email address. This is distinct from the September post about formatting directions with Markdown and from the earlier notifications post about staff role changes. The copy names the visible Waiting text and temporary address, addresses recipients and staff, and closes with a concrete team review of the reusable note.",
+  "screenshot_file": "artvandelay/auth-artvandelay-settings-replies-desktop-light-fold.png",
+  "slot": "monday",
+  "social": {
+    "bluesky": "A source should not need to share an email address just to see what happens next. Hush Line gives senders a temporary address for message status. Recipients and staff can set one Waiting note that confirms receipt and explains the next step. Review yours with the intake team.",
+    "linkedin": "An intake update should not require a source to share an email address.\n\nWhen a message arrives in Hush Line, the sender gets a temporary address where they can check its status. Recipients and staff write the Waiting text in Settings > Message Statuses. That text can confirm receipt and explain what to do next.\n\nThis design keeps routine guidance on the status page instead of making an email address the price of an update. It also gives staff one shared message to maintain.\n\nReview the Waiting text with your intake team. Keep it useful to any sender, and put the next step where they can return to it.",
+    "mastodon": "An intake update should not require a source to share an email address.\n\nHush Line gives the sender a temporary address where they can check message status. Recipients and staff set the Waiting text in Message Statuses, using one reusable note to confirm receipt and explain the next step.\n\nReview that text with your intake team. Keep it suitable for any sender and put the next step where they can return to it."
+  },
+  "source_pr_numbers": [],
+  "subtext": "Message Statuses appear at the sender’s temporary address, so a team can share the next step without collecting an email address.",
+  "audience_scope": "recipient-shared",
+  "concept_key": "settings-replies",
+  "copy_brief": "Write for recipients and staff using Hush Line day to day, not for platform admins.",
+  "editorial_intent": {
+    "audience_scope": "recipient-shared",
+    "content_format": "design_principle",
+    "content_format_label": "Design principle",
+    "label": "Recipients and staff",
+    "reader_need": "Help a recipient or staff member improve a repeatable sensitive-intake workflow.",
+    "visual_role": "supporting_screenshot"
+  },
+  "matched_pull_requests": [],
+  "screen_key": "/settings/replies",
+  "template_name": "hushline-daily-desktop-template.html",
+  "theme": "light",
+  "title": "Settings - Message Statuses (artvandelay)",
+  "topic_family": "message-statuses",
+  "visual_selection_reason": "Selected screenshots only after choosing the Recipients and staff editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+  "viewport": "desktop"
+}
