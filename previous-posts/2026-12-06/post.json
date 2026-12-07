@@ -1,0 +1,36 @@
+{
+  "slot": "sunday",
+  "planned_date": "2026-12-06",
+  "screenshot_file": "artvandelay/auth-artvandelay-settings-advanced-desktop-light-fold.png",
+  "content_key": "auth-artvandelay-settings-advanced",
+  "content_format": "workflow_teardown",
+  "headline": "Prepare the account export before a handoff",
+  "subtext": "Recipients and staff can encrypt the export with a PGP key, assign it to an authorized person, and confirm that person can decrypt it before considering account deletion.",
+  "image_alt_text": "Social graphic titled “Prepare the account export before a handoff.” It shows the light-mode Hush Line Settings page with Advanced selected. The Download My Data section appears first with a selected “Encrypt export with my PGP key” checkbox and a “Download My Data” button. Below it, the Delete Account section warns that deletion is permanent and shows a red “Delete Account” button.",
+  "social": {
+    "bluesky": "Before a recipient or staff member closes a Hush Line account, decide what the team needs to keep. In Settings > Advanced, keep “Encrypt export with my PGP key” selected, then choose “Download My Data.” Assign an authorized holder and verify they can decrypt the export.",
+    "linkedin": "An account handoff should begin with a decision about what your team needs to keep.\n\nFor a recipient or staff member preparing to stop using a Hush Line account:\n\n1. Open Settings > Advanced.\n2. Decide whether an authorized person needs an account export for the team’s records.\n3. If so, keep “Encrypt export with my PGP key” selected, then choose “Download My Data.” The ZIP contains CSV exports and encrypted PGP messages.\n4. Assign the export to the person responsible for it and confirm that person can decrypt it.\n5. Treat “Delete Account” as a separate, final decision. It cannot be undone.\n\nBefore anyone leaves the workflow, record who will hold the export and verify their access.",
+    "mastodon": "When a recipient or staff member stops using a Hush Line account, decide what the team needs to keep before deleting anything.\n\nOpen Settings > Advanced. If an authorized person needs a copy, keep “Encrypt export with my PGP key” selected and choose “Download My Data.” Assign who will hold the export and verify they can decrypt it.\n\nTreat “Delete Account” as a separate, final decision. It cannot be undone."
+  },
+  "rationale": "The only eligible candidate is a documented cooldown fallback. This post uses a new workflow-teardown angle: preserving authorized access to an encrypted export during a staff handoff before anyone considers deletion. That is distinct from the September post about clear action labels. The copy names the visible controls, addresses recipients and staff directly, and closes with a specific ownership-and-access check.",
+  "source_pr_numbers": [],
+  "audience_scope": "recipient-shared",
+  "concept_key": "settings-advanced",
+  "copy_brief": "Write for recipients and staff using Hush Line day to day, not for platform admins.",
+  "editorial_intent": {
+    "audience_scope": "recipient-shared",
+    "content_format": "workflow_teardown",
+    "content_format_label": "Workflow teardown",
+    "label": "Recipients and staff",
+    "reader_need": "Help a recipient or staff member improve a repeatable sensitive-intake workflow.",
+    "visual_role": "supporting_screenshot"
+  },
+  "matched_pull_requests": [],
+  "screen_key": "/settings/advanced",
+  "template_name": "hushline-daily-desktop-template-2.html",
+  "theme": "light",
+  "title": "Settings - Advanced (artvandelay)",
+  "topic_family": "settings-advanced",
+  "visual_selection_reason": "Selected screenshots only after choosing the Recipients and staff editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+  "viewport": "desktop"
+}

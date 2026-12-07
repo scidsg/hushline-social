@@ -1,0 +1,35 @@
+Slot: sunday
+Planned date: 2026-12-06
+Template: hushline-daily-desktop-template-2.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/artvandelay/auth-artvandelay-settings-advanced-desktop-light-fold.png
+Content key: auth-artvandelay-settings-advanced
+Headline: Prepare the account export before a handoff
+Subtext: Recipients and staff can encrypt the export with a PGP key, assign it to an authorized person, and confirm that person can decrypt it before considering account deletion.
+
+Image alt text
+Social graphic titled “Prepare the account export before a handoff.” It shows the light-mode Hush Line Settings page with Advanced selected. The Download My Data section appears first with a selected “Encrypt export with my PGP key” checkbox and a “Download My Data” button. Below it, the Delete Account section warns that deletion is permanent and shows a red “Delete Account” button.
+
+Social post copy
+
+LinkedIn (690/3000)
+An account handoff should begin with a decision about what your team needs to keep.
+
+For a recipient or staff member preparing to stop using a Hush Line account:
+
+1. Open Settings > Advanced.
+2. Decide whether an authorized person needs an account export for the team’s records.
+3. If so, keep “Encrypt export with my PGP key” selected, then choose “Download My Data.” The ZIP contains CSV exports and encrypted PGP messages.
+4. Assign the export to the person responsible for it and confirm that person can decrypt it.
+5. Treat “Delete Account” as a separate, final decision. It cannot be undone.
+
+Before anyone leaves the workflow, record who will hold the export and verify their access.
+
+Mastodon (409/500)
+When a recipient or staff member stops using a Hush Line account, decide what the team needs to keep before deleting anything.
+
+Open Settings > Advanced. If an authorized person needs a copy, keep “Encrypt export with my PGP key” selected and choose “Download My Data.” Assign who will hold the export and verify they can decrypt it.
+
+Treat “Delete Account” as a separate, final decision. It cannot be undone.
+
+Bluesky (270/300)
+Before a recipient or staff member closes a Hush Line account, decide what the team needs to keep. In Settings > Advanced, keep “Encrypt export with my PGP key” selected, then choose “Download My Data.” Assign an authorized holder and verify they can decrypt the export.
