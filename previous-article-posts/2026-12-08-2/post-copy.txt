@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-08
+Publish mode: text
+Source: CBS News
+Article URL: https://www.cbsnews.com/news/ford-carbon-monoxide-recall-lawsuits/
+Content key: weekly-news-cbs-news-ford-sued-after-704k-vehicles-recalled-over-carbon-monoxide-leaks
+Headline: Whistleblower-related reporting from CBS News
+Subtext: CBS News reports: Ford sued after 704K vehicles recalled over carbon monoxide leaks
+
+Social post copy
+
+LinkedIn (399/3000)
+Ford sued after 704K vehicles recalled over carbon monoxide leaks.
+
+Two class-action lawsuits allege that Ford concealed a safety defect that could cause carbon monoxide fumes to leak into some of its vehicles.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/ford-carbon-monoxide-recall-lawsuits/
+
+Set up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (259/500)
+Ford sued after 704K vehicles recalled over carbon monoxide leaks.
+
+Source protection starts before publication.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/ford-carbon-monoxide-recall-lawsuits/
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (213/300)
+Ford sued after 704K vehicles recalled over carbon monoxide leaks.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/ford-carbon-monoxide-recall-lawsuits/
+
+Sign up for Hush Line at https://hushline.app.
