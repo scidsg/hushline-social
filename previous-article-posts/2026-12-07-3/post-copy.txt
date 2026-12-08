@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-07
+Publish mode: text
+Source: Al Jazeera
+Article URL: https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss
+Content key: weekly-news-al-jazeera-trump-administration-diverts-300m-tiktok-settlement-to-dc-projects
+Headline: Whistleblower-related reporting from Al Jazeera
+Subtext: Al Jazeera reports: Trump administration diverts $300m TikTok settlement to DC projects
+
+Social post copy
+
+LinkedIn (451/3000)
+Trump administration diverts $300m TikTok settlement to DC projects.
+
+US legislators and watchdog groups say the move to earmark settlement funds for construction projects is illegal.
+
+Read the article from Al Jazeera
+https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss
+
+Give people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (351/500)
+Trump administration diverts $300m TikTok settlement to DC projects.
+
+Oversight depends on people being able to bring evidence forward safely.
+
+Read the article from Al Jazeera
+https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (277/300)
+Trump administration diverts $300m TikTok settlement to DC projects.
+
+Read the article from Al Jazeera
+https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss
+
+Sign up for Hush Line at https://hushline.app.

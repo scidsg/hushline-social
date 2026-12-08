@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-07",
+  "weekday": "monday",
+  "publish_mode": "text",
+  "source": "Al Jazeera",
+  "title": "Trump administration diverts $300m TikTok settlement to DC projects",
+  "article_url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
+  "article_description": "US legislators and watchdog groups say the move to earmark settlement funds for construction projects is illegal.",
+  "article_image_url": "",
+  "article_published_at": "2026-12-07T20:37:28.000Z",
+  "relevance_score": 11,
+  "article_angle": "enforcement",
+  "content_key": "weekly-news-al-jazeera-trump-administration-diverts-300m-tiktok-settlement-to-dc-projects",
+  "headline": "Whistleblower-related reporting from Al Jazeera",
+  "subtext": "Al Jazeera reports: Trump administration diverts $300m TikTok settlement to DC projects",
+  "social": {
+    "bluesky": "Trump administration diverts $300m TikTok settlement to DC projects.\n\nRead the article from Al Jazeera\nhttps://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Trump administration diverts $300m TikTok settlement to DC projects.\n\nUS legislators and watchdog groups say the move to earmark settlement funds for construction projects is illegal.\n\nRead the article from Al Jazeera\nhttps://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss\n\nGive people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Trump administration diverts $300m TikTok settlement to DC projects.\n\nOversight depends on people being able to bring evidence forward safely.\n\nRead the article from Al Jazeera\nhttps://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
