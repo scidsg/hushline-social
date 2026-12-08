@@ -1,0 +1,29 @@
+Slot: tuesday
+Planned date: 2026-12-08
+Template: hushline-daily-desktop-template-2.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/artvandelay/auth-artvandelay-tools-email-validation-status-valid-desktop-light-fold.png
+Content key: auth-artvandelay-tools-email-validation-status-valid
+Headline: Do not treat Email Validation as proof of every claim
+Subtext: Email Validation checks DKIM, SPF, and DMARC. Recipients still need to assess the message, links, and attachments separately.
+
+Image alt text
+A Hush Line social graphic titled “Do not treat Email Validation as proof of every claim.” The text says recipients must assess the message, links, and attachments separately. The supporting desktop screenshot shows Email Validation with a Raw Email Headers field, Validate Headers and Download Report buttons, and a Validation Summary with a green check stating that the email appears to originate from the stated sender.
+
+Social post copy
+
+LinkedIn (608/3000)
+A passing email header check does not prove that every claim in the message is true.
+
+Hush Line Email Validation lets recipients and staff paste Raw Email Headers and review DKIM, SPF, and DMARC. A result that says the email appears to originate from the stated sender supports that narrow conclusion. It does not verify the message’s claims or make its links and attachments safe.
+
+Use the Validation Summary as one check in your review. Assess the claims, links, and attachments separately before acting.
+
+For the next uncertain email, separate what the header result confirms from what still needs review.
+
+Mastodon (405/500)
+Do not read a passing header check as proof that an email is trustworthy. Hush Line Email Validation lets recipients and staff inspect Raw Email Headers for DKIM, SPF, and DMARC. “Appears to originate from the stated sender” is a narrow result: it does not verify the message’s claims, links, or attachments.
+
+Use the Validation Summary for the origin check, then review the rest separately before acting.
+
+Bluesky (282/300)
+A passing header check does not prove that an email’s claims, links, or attachments are trustworthy. Hush Line Email Validation checks Raw Email Headers for DKIM, SPF, and DMARC. Recipients and staff should treat the Validation Summary as one check, then review the rest separately.
