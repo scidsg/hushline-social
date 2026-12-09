@@ -1,0 +1,36 @@
+{
+  "slot": "wednesday",
+  "planned_date": "2026-12-09",
+  "screenshot_file": "artvandelay/auth-artvandelay-settings-notifications-desktop-light-fold.png",
+  "content_key": "auth-artvandelay-settings-notifications",
+  "content_format": "feature_benefit",
+  "headline": "Get the alert without putting the tip in email",
+  "subtext": "Recipients can use email for a simple new-tip notice, review the tip in the Hush Line inbox, or include encrypted contents in email when the workflow requires it.",
+  "image_alt_text": "Light-mode Hush Line social graphic headed \"Get the alert without putting the tip in email.\" It shows Settings > Notifications with Tip Notifications on, three private recipient email addresses marked Enabled with PGP keys configured, and an Add Recipient button.",
+  "social": {
+    "bluesky": "Your team can learn that a new tip arrived without putting the tip in email. Hush Line recipients can use a simple email notice, review the tip in the inbox, or include encrypted contents in email when needed. Open Settings > Notifications and choose what fits your review workflow.",
+    "linkedin": "A new tip can need attention without putting its contents in email.\n\nHush Line can show new tips in the inbox and can also send email notifications. Recipients and staff can use email as a simple notice, then open the Hush Line inbox to review the tip. When a team's workflow requires email delivery, it can choose to include the encrypted tip contents.\n\nNotification addresses stay private and do not appear on the public tip line. A shared recipient account can also notify more than one team address, with a PGP key for each recipient.\n\nBefore the next tip arrives, open Settings > Notifications. Choose who gets email, whether it is a simple notice or includes encrypted contents, and where the team will review the tip.",
+    "mastodon": "Email can tell your team that a new tip arrived without carrying the tip itself.\n\nHush Line shows new tips in the inbox and can also send email notifications. Recipients and staff choose a simple notice or include encrypted tip contents when their workflow requires it. Notification addresses stay off the public tip line.\n\nBefore the next tip, open Settings > Notifications and decide who gets email, what it contains, and where the team will review the tip."
+  },
+  "rationale": "The only eligible screenshot is a cooldown fallback, so this post uses a fresh feature-benefit angle: separating notice of a new tip from delivery of its contents. It names the visible Notifications task, speaks directly to recipients and staff who share an intake workflow, explains the inbox and email choices in plain language, and closes with a new setup action rather than repeating the earlier role-change and offboarding message.",
+  "source_pr_numbers": [],
+  "audience_scope": "recipient-shared",
+  "concept_key": "settings-notifications",
+  "copy_brief": "Write for recipients and staff using Hush Line day to day, not for platform admins.",
+  "editorial_intent": {
+    "audience_scope": "recipient-shared",
+    "content_format": "feature_benefit",
+    "content_format_label": "Feature benefit",
+    "label": "Recipients and staff",
+    "reader_need": "Help a recipient or staff member improve a repeatable sensitive-intake workflow.",
+    "visual_role": "supporting_screenshot"
+  },
+  "matched_pull_requests": [],
+  "screen_key": "/settings/notifications",
+  "template_name": "hushline-daily-desktop-template.html",
+  "theme": "light",
+  "title": "Settings - Notifications (artvandelay)",
+  "topic_family": "notifications",
+  "visual_selection_reason": "Selected screenshots only after choosing the Recipients and staff editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+  "viewport": "desktop"
+}

@@ -1,0 +1,31 @@
+Slot: wednesday
+Planned date: 2026-12-09
+Template: hushline-daily-desktop-template.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/artvandelay/auth-artvandelay-settings-notifications-desktop-light-fold.png
+Content key: auth-artvandelay-settings-notifications
+Headline: Get the alert without putting the tip in email
+Subtext: Recipients can use email for a simple new-tip notice, review the tip in the Hush Line inbox, or include encrypted contents in email when the workflow requires it.
+
+Image alt text
+Light-mode Hush Line social graphic headed "Get the alert without putting the tip in email." It shows Settings > Notifications with Tip Notifications on, three private recipient email addresses marked Enabled with PGP keys configured, and an Add Recipient button.
+
+Social post copy
+
+LinkedIn (724/3000)
+A new tip can need attention without putting its contents in email.
+
+Hush Line can show new tips in the inbox and can also send email notifications. Recipients and staff can use email as a simple notice, then open the Hush Line inbox to review the tip. When a team's workflow requires email delivery, it can choose to include the encrypted tip contents.
+
+Notification addresses stay private and do not appear on the public tip line. A shared recipient account can also notify more than one team address, with a PGP key for each recipient.
+
+Before the next tip arrives, open Settings > Notifications. Choose who gets email, whether it is a simple notice or includes encrypted contents, and where the team will review the tip.
+
+Mastodon (459/500)
+Email can tell your team that a new tip arrived without carrying the tip itself.
+
+Hush Line shows new tips in the inbox and can also send email notifications. Recipients and staff choose a simple notice or include encrypted tip contents when their workflow requires it. Notification addresses stay off the public tip line.
+
+Before the next tip, open Settings > Notifications and decide who gets email, what it contains, and where the team will review the tip.
+
+Bluesky (282/300)
+Your team can learn that a new tip arrived without putting the tip in email. Hush Line recipients can use a simple email notice, review the tip in the inbox, or include encrypted contents in email when needed. Open Settings > Notifications and choose what fits your review workflow.
