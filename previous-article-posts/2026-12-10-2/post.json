@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-10",
+  "weekday": "thursday",
+  "publish_mode": "text",
+  "source": "CBS News",
+  "title": "ICE failed to track use-of-force complaints, top DHS watchdog finds",
+  "article_url": "https://www.cbsnews.com/news/ice-failed-track-thousands-use-of-force-complaints-top-dhs-watchdog-finds/",
+  "article_description": "One ICE official described the email system used to manage misconduct allegations as a \"1980s approach to a 2026 problem.\"",
+  "article_image_url": "",
+  "article_published_at": "2026-12-10T14:36:00.000Z",
+  "relevance_score": 9,
+  "article_angle": "enforcement",
+  "content_key": "weekly-news-cbs-news-ice-failed-to-track-use-of-force-complaints-top-dhs-watchdog-finds",
+  "headline": "Whistleblower-related reporting from CBS News",
+  "subtext": "CBS News reports: ICE failed to track use-of-force complaints, top DHS watchdog finds",
+  "social": {
+    "bluesky": "ICE failed to track use-of-force complaints, top DHS watchdog finds.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/ice-failed-track-thousands-use-of-force-complaints-top-dhs-watchdog-finds/\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "ICE failed to track use-of-force complaints, top DHS watchdog finds.\n\nOne ICE official described the email system used to manage misconduct allegations as a \"1980s approach to a 2026 problem.\".\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/ice-failed-track-thousands-use-of-force-complaints-top-dhs-watchdog-finds/\n\nMake your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "ICE failed to track use-of-force complaints, top DHS watchdog finds.\n\nOversight depends on people being able to bring evidence forward safely.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/ice-failed-track-thousands-use-of-force-complaints-top-dhs-watchdog-finds/\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}

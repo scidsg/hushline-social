@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-10
+Publish mode: text
+Source: CBS News
+Article URL: https://www.cbsnews.com/news/ice-failed-track-thousands-use-of-force-complaints-top-dhs-watchdog-finds/
+Content key: weekly-news-cbs-news-ice-failed-to-track-use-of-force-complaints-top-dhs-watchdog-finds
+Headline: Whistleblower-related reporting from CBS News
+Subtext: CBS News reports: ICE failed to track use-of-force complaints, top DHS watchdog finds
+
+Social post copy
+
+LinkedIn (434/3000)
+ICE failed to track use-of-force complaints, top DHS watchdog finds.
+
+One ICE official described the email system used to manage misconduct allegations as a "1980s approach to a 2026 problem.".
+
+Read the article from CBS News
+https://www.cbsnews.com/news/ice-failed-track-thousands-use-of-force-complaints-top-dhs-watchdog-finds/
+
+Make your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (326/500)
+ICE failed to track use-of-force complaints, top DHS watchdog finds.
+
+Oversight depends on people being able to bring evidence forward safely.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/ice-failed-track-thousands-use-of-force-complaints-top-dhs-watchdog-finds/
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (252/300)
+ICE failed to track use-of-force complaints, top DHS watchdog finds.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/ice-failed-track-thousands-use-of-force-complaints-top-dhs-watchdog-finds/
+
+Sign up for Hush Line at https://hushline.app.
