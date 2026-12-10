@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-10",
+  "weekday": "thursday",
+  "publish_mode": "text",
+  "source": "BBC News",
+  "title": "Burnham says BBC funding leaks were unfortunate but could help shape plans",
+  "article_url": "https://www.bbc.co.uk/news/articles/ckqx51e1prvgo?at_medium=RSS&at_campaign=rss",
+  "article_description": "The government is set to publish a white paper on the future funding of the BBC next week.",
+  "article_image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d99/live/7fa8e020-f49e-11f1-9cf6-916ee17e48f6.png",
+  "article_published_at": "2026-12-10T15:20:47.000Z",
+  "relevance_score": 8,
+  "article_angle": "source-protection",
+  "content_key": "weekly-news-bbc-news-burnham-says-bbc-funding-leaks-were-unfortunate-but-could-help-shape-plans",
+  "headline": "Whistleblower-related reporting from BBC News",
+  "subtext": "BBC News reports: Burnham says BBC funding leaks were unfortunate but could help shape plans",
+  "social": {
+    "bluesky": "Burnham says BBC funding leaks were unfortunate but could help shape plans.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/ckqx51e1prvgo?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Burnham says BBC funding leaks were unfortunate but could help shape plans.\n\nThe government is set to publish a white paper on the future funding of the BBC next week.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/ckqx51e1prvgo?at_medium=RSS&at_campaign=rss\n\nMake your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Burnham says BBC funding leaks were unfortunate but could help shape plans.\n\nSource protection starts before publication.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/ckqx51e1prvgo?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
