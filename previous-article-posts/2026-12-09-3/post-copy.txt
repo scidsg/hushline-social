@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-09
+Publish mode: text
+Source: The New York Times
+Article URL: https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html
+Content key: weekly-news-the-new-york-times-cesar-chavez-is-newly-accused-of-sexual-misconduct-involving-youn
+Headline: Whistleblower-related reporting from The New York Times
+Subtext: The New York Times reports: Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls
+
+Social post copy
+
+LinkedIn (410/3000)
+Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls.
+
+Two lawsuits accuse the United Farm Workers leader of sexually abusing two girls under the age of 10 in the 1980s.
+
+Read the article from The New York Times
+https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html
+
+Give sources a safer way to make first contact. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (313/500)
+Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls.
+
+Accountability reporting needs a safe enough way to make contact.
+
+Read the article from The New York Times
+https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (246/300)
+Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls.
+
+Read the article from The New York Times
+https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html
+
+Sign up for Hush Line at https://hushline.app.
