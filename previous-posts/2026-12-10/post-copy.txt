@@ -1,0 +1,27 @@
+Slot: thursday
+Planned date: 2026-12-10
+Template: hushline-daily-desktop-template-2.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/guest/guest-directory-verified-desktop-light-fold.png
+Content key: guest-directory-verified
+Headline: Find a reporting option without registering
+Subtext: The public Directory keeps Attorneys, Journalists, SecureDrop, GlobaLeaks, and Verified accounts visible before sign-in.
+
+Image alt text
+Light-mode Hush Line social graphic titled “Find a reporting option without registering.” A desktop screenshot of the public Directory shows tabs for Verified accounts, Attorneys, Journalists, SecureDrop, and GlobaLeaks; a search field; an explanation of the Verified label; and a recipient card. The graphic illustrates a plain-language whistleblowing-system principle: visitors can see available reporting options before signing in or sharing a tip.
+
+Social post copy
+
+LinkedIn (466/3000)
+You should be able to see reporting options without creating an account.
+
+That is a practical part of an accessible whistleblowing system: a person can understand what is available before sharing a disclosure.
+
+The Hush Line Directory lists Attorneys, Journalists, SecureDrop, GlobaLeaks, and Verified accounts in one public view. It also explains that no account is required to send a message.
+
+Browse the Directory while signed out. Share a tip when you are ready.
+
+Mastodon (309/500)
+A whistleblowing system should let people see reporting options before asking them to register. Hush Line’s public Directory lists Attorneys, Journalists, SecureDrop, GlobaLeaks, and Verified accounts, and says no account is required to send a message. Browse while signed out; share a tip when you are ready.
+
+Bluesky (231/300)
+Looking for a reporting option should not require registration. Hush Line’s public Directory shows Attorneys, Journalists, SecureDrop, GlobaLeaks, and Verified accounts. Browse while signed out, then share a tip when you are ready.

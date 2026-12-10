@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-10",
+  "post": {
+    "content_key": "guest-directory-verified",
+    "content_format": "iso_37002_principle",
+    "headline": "Find a reporting option without registering",
+    "image_alt_text": "Light-mode Hush Line social graphic titled “Find a reporting option without registering.” A desktop screenshot of the public Directory shows tabs for Verified accounts, Attorneys, Journalists, SecureDrop, and GlobaLeaks; a search field; an explanation of the Verified label; and a recipient card. The graphic illustrates a plain-language whistleblowing-system principle: visitors can see available reporting options before signing in or sharing a tip.",
+    "planned_date": "2026-12-10",
+    "rationale": "The screenshot is a required cooldown fallback, so this ISO 37002 principle post avoids the December 2 recipient-selection checklist and focuses instead on access before registration. It uses the visible Directory categories and account-free path to explain why people should be able to see reporting options before sharing anything, then closes with a distinct signed-out browsing action.",
+    "screenshot_file": "guest/guest-directory-verified-desktop-light-fold.png",
+    "slot": "thursday",
+    "social": {
+      "bluesky": "Looking for a reporting option should not require registration. Hush Line’s public Directory shows Attorneys, Journalists, SecureDrop, GlobaLeaks, and Verified accounts. Browse while signed out, then share a tip when you are ready.",
+      "linkedin": "You should be able to see reporting options without creating an account.\n\nThat is a practical part of an accessible whistleblowing system: a person can understand what is available before sharing a disclosure.\n\nThe Hush Line Directory lists Attorneys, Journalists, SecureDrop, GlobaLeaks, and Verified accounts in one public view. It also explains that no account is required to send a message.\n\nBrowse the Directory while signed out. Share a tip when you are ready.",
+      "mastodon": "A whistleblowing system should let people see reporting options before asking them to register. Hush Line’s public Directory lists Attorneys, Journalists, SecureDrop, GlobaLeaks, and Verified accounts, and says no account is required to send a message. Browse while signed out; share a tip when you are ready."
+    },
+    "source_pr_numbers": [],
+    "subtext": "The public Directory keeps Attorneys, Journalists, SecureDrop, GlobaLeaks, and Verified accounts visible before sign-in.",
+    "audience_scope": "public",
+    "concept_key": "directory-verified",
+    "copy_brief": "Write for sources and public users evaluating or using Hush Line.",
+    "editorial_intent": {
+      "audience_scope": "public",
+      "content_format": "iso_37002_principle",
+      "content_format_label": "ISO 37002 principle",
+      "label": "Public sources and visitors",
+      "reader_need": "Help someone decide whether Hush Line is the right place to make safe first contact or find a trusted recipient.",
+      "visual_role": "supporting_screenshot"
+    },
+    "matched_pull_requests": [
+      {
+        "merged_at": "2026-10-10T20:51:13Z",
+        "number": 2472,
+        "title": "Confirm only verified digest-pinned production release runs"
+      }
+    ],
+    "screen_key": "directory-index",
+    "template_name": "hushline-daily-desktop-template-2.html",
+    "theme": "light",
+    "title": "Directory - Verified",
+    "topic_family": "directory",
+    "visual_selection_reason": "Selected screenshots only after choosing the Public sources and visitors editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+    "viewport": "desktop"
+  },
+  "summary": "An ISO 37002 principle post about seeing Hush Line reporting options without registering first.",
+  "critic": {
+    "blocked": false,
+    "criteria": [
+      {
+        "id": "topic_freshness",
+        "label": "Topic freshness",
+        "max_score": 2,
+        "rationale": "Topic family directory appeared recently but not in the last two posts.",
+        "score": 1
+      },
+      {
+        "id": "hook_freshness",
+        "label": "Hook freshness",
+        "max_score": 2,
+        "rationale": "Opening hook is distinct from recent archive hooks.",
+        "score": 2
+      },
+      {
+        "id": "format_novelty",
+        "label": "Format novelty",
+        "max_score": 2,
+        "rationale": "Format iso_37002_principle is not overused in the recent archive.",
+        "score": 2
+      },
+      {
+        "id": "audience_specificity",
+        "label": "Audience specificity",
+        "max_score": 2,
+        "rationale": "Copy contains 5 signal(s) for public.",
+        "score": 2
+      },
+      {
+        "id": "concrete_reader_value",
+        "label": "Concrete reader value",
+        "max_score": 2,
+        "rationale": "Copy gives 3 concrete action/value signal(s).",
+        "score": 2
+      },
+      {
+        "id": "hushline_relevance",
+        "label": "Hush Line relevance",
+        "max_score": 2,
+        "rationale": "Copy is tied to Hush Line or a concrete Hush Line surface.",
+        "score": 2
+      },
+      {
+        "id": "cta_freshness",
+        "label": "CTA freshness",
+        "max_score": 2,
+        "rationale": "CTA pattern is fresh against the configured CTA cooldown.",
+        "score": 2
+      },
+      {
+        "id": "safety_compliance",
+        "label": "Safety and compliance",
+        "max_score": 2,
+        "rationale": "Copy avoids unsupported safety, anonymity, and recency claims.",
+        "score": 2
+      }
+    ],
+    "failed_criteria": [],
+    "max_score": 16,
+    "passed": true,
+    "rationale": "Topic freshness: Topic family directory appeared recently but not in the last two posts. Hook freshness: Opening hook is distinct from recent archive hooks. Format novelty: Format iso_37002_principle is not overused in the recent archive. Audience specificity: Copy contains 5 signal(s) for public. Concrete reader value: Copy gives 3 concrete action/value signal(s). Hush Line relevance: Copy is tied to Hush Line or a concrete Hush Line surface. CTA freshness: CTA pattern is fresh against the configured CTA cooldown. Safety and compliance: Copy avoids unsupported safety, anonymity, and recency claims.",
+    "score": 15,
+    "threshold": 12
+  }
+}
