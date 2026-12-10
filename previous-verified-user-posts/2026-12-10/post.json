@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-10",
+  "display_name": "Nathan Freitas aka n8fr8",
+  "editorial_format_label": "Source-safe first contact",
+  "headline": "Nathan Freitas aka n8fr8",
+  "image_alt_text": "A social card featuring verified Hush Line user Nathan Freitas aka n8fr8, their bio, their tip line URL, and a QR code that links to the same URL.",
+  "opening_line": "First contact should be source-safe.",
+  "planned_date": "2026-12-10",
+  "primary_username": "n8fr8",
+  "qr_code_file": "verified-user-qr.png",
+  "social": {
+    "bluesky": "First contact should be source-safe.\n\nNathan Freitas is the founder and director of Guardian Project, an award-winning open-source mobile security collaborative.\n\nStart with Nathan Freitas aka n8fr8's verified Hush Line URL: https://tips.hushline.app/to/n8fr8",
+    "linkedin": "First contact should be source-safe.\n\nNathan Freitas is the founder and director of Guardian Project, an award-winning open-source mobile security collaborative with millions of users and beneficiaries worldwide.\n\nStart with Nathan Freitas aka n8fr8's verified Hush Line URL: https://tips.hushline.app/to/n8fr8.",
+    "mastodon": "First contact should be source-safe.\n\nNathan Freitas is the founder and director of Guardian Project, an award-winning open-source mobile security collaborative serving millions worldwide.\n\nStart with Nathan Freitas aka n8fr8's verified Hush Line URL: https://tips.hushline.app/to/n8fr8."
+  },
+  "slot": "verified-user-weekly",
+  "source": "https://tips.hushline.app/directory/users.json",
+  "subtext": "Nathan is the founder and director of Guardian Project, an award-winning, open-source, mobile security collaborative with millions of users and beneficiaries worldwide.",
+  "user_link": "https://tips.hushline.app/to/n8fr8",
+  "user_url": "https://tips.hushline.app/to/n8fr8",
+  "verified_user_format": "source_safe_first_contact"
+}
