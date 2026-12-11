@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-11",
+  "post": {
+    "slot": "friday",
+    "planned_date": "2026-12-11",
+    "screenshot_file": "artvandelay/auth-artvandelay-settings-advanced-desktop-light-fold.png",
+    "content_key": "auth-artvandelay-settings-advanced",
+    "content_format": "myth_vs_reality",
+    "headline": "Extra files require extra care",
+    "subtext": "Recipients can create files on dates named by their written policy and place each one directly in its designated storage.",
+    "image_alt_text": "Graphic showing the light-mode Hush Line Advanced settings page with the headline “Extra files require extra care.” The page includes Download My Data, a checked “Encrypt export with my PGP key” option, and Delete Account. The graphic supports the contrast between saving extra files and making deliberate, protected downloads.",
+    "social": {
+      "bluesky": "Myth: An extra file is harmless.\n\nReality: Each new file requires protection. Use Download My Data only on dates listed in your written policy. Turn on Encrypt export and move the file directly to its designated storage.",
+      "linkedin": "Myth: Saving a second file is harmless.\n\nReality: Each new file creates another place where sensitive information can be lost, exposed, or remain beyond the agreed period.\n\nRecipients can use Download My Data on dates listed in their written backup or retention policy. Turn on Encrypt export, and move the file directly to the storage named in that policy. Avoid convenience duplicates.\n\nAt your next policy review, note the trigger, destination, and review date for every Hush Line file.",
+      "mastodon": "Myth: An extra file is harmless.\n\nReality: Each new file creates another place where sensitive information can be lost, exposed, or remain too long. Recipients can use Download My Data on dates listed in their written policy. Turn on Encrypt export and move the file directly to its designated storage.\n\nAt the next policy review, note the trigger, destination, and review date for every Hush Line file."
+    },
+    "rationale": "The required fallback screenshot is reused with a distinct file-minimization angle: each download adds a place where sensitive information must be protected. The post names the visible download and encryption controls and gives recipients a repeatable policy check, without returning to the recent account-handoff message.",
+    "source_pr_numbers": [],
+    "audience_scope": "recipient-shared",
+    "concept_key": "settings-advanced",
+    "copy_brief": "Write for recipients and staff using Hush Line day to day, not for platform admins.",
+    "editorial_intent": {
+      "audience_scope": "recipient-shared",
+      "content_format": "myth_vs_reality",
+      "content_format_label": "Myth versus reality",
+      "label": "Recipients and staff",
+      "reader_need": "Help a recipient or staff member improve a repeatable sensitive-intake workflow.",
+      "visual_role": "supporting_screenshot"
+    },
+    "matched_pull_requests": [],
+    "screen_key": "/settings/advanced",
+    "template_name": "hushline-daily-desktop-template.html",
+    "theme": "light",
+    "title": "Settings - Advanced (artvandelay)",
+    "topic_family": "settings-advanced",
+    "visual_selection_reason": "Selected screenshots only after choosing the Recipients and staff editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+    "viewport": "desktop"
+  },
+  "summary": "One recipient-facing myth-versus-reality post about limiting extra files from account downloads.",
+  "critic": {
+    "blocked": false,
+    "criteria": [
+      {
+        "id": "topic_freshness",
+        "label": "Topic freshness",
+        "max_score": 2,
+        "rationale": "Topic family settings-advanced appeared recently but not in the last two posts.",
+        "score": 1
+      },
+      {
+        "id": "hook_freshness",
+        "label": "Hook freshness",
+        "max_score": 2,
+        "rationale": "Opening hook is distinct from recent archive hooks.",
+        "score": 2
+      },
+      {
+        "id": "format_novelty",
+        "label": "Format novelty",
+        "max_score": 2,
+        "rationale": "Format myth_vs_reality is not overused in the recent archive.",
+        "score": 2
+      },
+      {
+        "id": "audience_specificity",
+        "label": "Audience specificity",
+        "max_score": 2,
+        "rationale": "Copy contains 3 signal(s) for recipient-shared.",
+        "score": 2
+      },
+      {
+        "id": "concrete_reader_value",
+        "label": "Concrete reader value",
+        "max_score": 2,
+        "rationale": "Copy gives 3 concrete action/value signal(s).",
+        "score": 2
+      },
+      {
+        "id": "hushline_relevance",
+        "label": "Hush Line relevance",
+        "max_score": 2,
+        "rationale": "Copy is tied to Hush Line or a concrete Hush Line surface.",
+        "score": 2
+      },
+      {
+        "id": "cta_freshness",
+        "label": "CTA freshness",
+        "max_score": 2,
+        "rationale": "CTA pattern is fresh against the configured CTA cooldown.",
+        "score": 2
+      },
+      {
+        "id": "safety_compliance",
+        "label": "Safety and compliance",
+        "max_score": 2,
+        "rationale": "Copy avoids unsupported safety, anonymity, and recency claims.",
+        "score": 2
+      }
+    ],
+    "failed_criteria": [],
+    "max_score": 16,
+    "passed": true,
+    "rationale": "Topic freshness: Topic family settings-advanced appeared recently but not in the last two posts. Hook freshness: Opening hook is distinct from recent archive hooks. Format novelty: Format myth_vs_reality is not overused in the recent archive. Audience specificity: Copy contains 3 signal(s) for recipient-shared. Concrete reader value: Copy gives 3 concrete action/value signal(s). Hush Line relevance: Copy is tied to Hush Line or a concrete Hush Line surface. CTA freshness: CTA pattern is fresh against the configured CTA cooldown. Safety and compliance: Copy avoids unsupported safety, anonymity, and recency claims.",
+    "score": 15,
+    "threshold": 12
+  }
+}

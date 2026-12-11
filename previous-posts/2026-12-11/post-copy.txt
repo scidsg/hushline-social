@@ -1,0 +1,33 @@
+Slot: friday
+Planned date: 2026-12-11
+Template: hushline-daily-desktop-template.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/artvandelay/auth-artvandelay-settings-advanced-desktop-light-fold.png
+Content key: auth-artvandelay-settings-advanced
+Headline: Extra files require extra care
+Subtext: Recipients can create files on dates named by their written policy and place each one directly in its designated storage.
+
+Image alt text
+Graphic showing the light-mode Hush Line Advanced settings page with the headline “Extra files require extra care.” The page includes Download My Data, a checked “Encrypt export with my PGP key” option, and Delete Account. The graphic supports the contrast between saving extra files and making deliberate, protected downloads.
+
+Social post copy
+
+LinkedIn (489/3000)
+Myth: Saving a second file is harmless.
+
+Reality: Each new file creates another place where sensitive information can be lost, exposed, or remain beyond the agreed period.
+
+Recipients can use Download My Data on dates listed in their written backup or retention policy. Turn on Encrypt export, and move the file directly to the storage named in that policy. Avoid convenience duplicates.
+
+At your next policy review, note the trigger, destination, and review date for every Hush Line file.
+
+Mastodon (403/500)
+Myth: An extra file is harmless.
+
+Reality: Each new file creates another place where sensitive information can be lost, exposed, or remain too long. Recipients can use Download My Data on dates listed in their written policy. Turn on Encrypt export and move the file directly to its designated storage.
+
+At the next policy review, note the trigger, destination, and review date for every Hush Line file.
+
+Bluesky (220/300)
+Myth: An extra file is harmless.
+
+Reality: Each new file requires protection. Use Download My Data only on dates listed in your written policy. Turn on Encrypt export and move the file directly to its designated storage.

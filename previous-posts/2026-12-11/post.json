@@ -1,0 +1,36 @@
+{
+  "slot": "friday",
+  "planned_date": "2026-12-11",
+  "screenshot_file": "artvandelay/auth-artvandelay-settings-advanced-desktop-light-fold.png",
+  "content_key": "auth-artvandelay-settings-advanced",
+  "content_format": "myth_vs_reality",
+  "headline": "Extra files require extra care",
+  "subtext": "Recipients can create files on dates named by their written policy and place each one directly in its designated storage.",
+  "image_alt_text": "Graphic showing the light-mode Hush Line Advanced settings page with the headline “Extra files require extra care.” The page includes Download My Data, a checked “Encrypt export with my PGP key” option, and Delete Account. The graphic supports the contrast between saving extra files and making deliberate, protected downloads.",
+  "social": {
+    "bluesky": "Myth: An extra file is harmless.\n\nReality: Each new file requires protection. Use Download My Data only on dates listed in your written policy. Turn on Encrypt export and move the file directly to its designated storage.",
+    "linkedin": "Myth: Saving a second file is harmless.\n\nReality: Each new file creates another place where sensitive information can be lost, exposed, or remain beyond the agreed period.\n\nRecipients can use Download My Data on dates listed in their written backup or retention policy. Turn on Encrypt export, and move the file directly to the storage named in that policy. Avoid convenience duplicates.\n\nAt your next policy review, note the trigger, destination, and review date for every Hush Line file.",
+    "mastodon": "Myth: An extra file is harmless.\n\nReality: Each new file creates another place where sensitive information can be lost, exposed, or remain too long. Recipients can use Download My Data on dates listed in their written policy. Turn on Encrypt export and move the file directly to its designated storage.\n\nAt the next policy review, note the trigger, destination, and review date for every Hush Line file."
+  },
+  "rationale": "The required fallback screenshot is reused with a distinct file-minimization angle: each download adds a place where sensitive information must be protected. The post names the visible download and encryption controls and gives recipients a repeatable policy check, without returning to the recent account-handoff message.",
+  "source_pr_numbers": [],
+  "audience_scope": "recipient-shared",
+  "concept_key": "settings-advanced",
+  "copy_brief": "Write for recipients and staff using Hush Line day to day, not for platform admins.",
+  "editorial_intent": {
+    "audience_scope": "recipient-shared",
+    "content_format": "myth_vs_reality",
+    "content_format_label": "Myth versus reality",
+    "label": "Recipients and staff",
+    "reader_need": "Help a recipient or staff member improve a repeatable sensitive-intake workflow.",
+    "visual_role": "supporting_screenshot"
+  },
+  "matched_pull_requests": [],
+  "screen_key": "/settings/advanced",
+  "template_name": "hushline-daily-desktop-template.html",
+  "theme": "light",
+  "title": "Settings - Advanced (artvandelay)",
+  "topic_family": "settings-advanced",
+  "visual_selection_reason": "Selected screenshots only after choosing the Recipients and staff editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+  "viewport": "desktop"
+}
