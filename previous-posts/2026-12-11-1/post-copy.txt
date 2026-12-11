@@ -1,0 +1,12 @@
+Social post copy
+
+LinkedIn
+Add a submission form to a reporting page you control
+
+If your organization already has a reporting page, a paid Super User can embed a Hush Line-hosted submission form there. Use the generated iframe unchanged on an allowed HTTPS domain, and avoid analytics, session replay, advertising pixels, or other scripts that can observe sender activity. If you cannot manage origin allowlists and Content Security Policy, link directly to the hosted Hush Line profile instead. Setup guide: https://github.com/scidsg/hushline/blob/b5a4af7d7ee0415100f1f899632acc2651859cd2/docs/library/using-your-tip-line/embeddable-forms.md
+
+Mastodon
+A paid Super User can add a Hush Line submission form to a website they control. Use the generated iframe unchanged on the exact HTTPS origin allowed in Hush Line. Keep tracking scripts, analytics, session replay and ads off the page. If you can’t manage origin allowlists and Content Security Policy, link directly to your hosted profile instead. Setup guide: https://github.com/scidsg/hushline/blob/b5a4af7d7ee0415100f1f899632acc2651859cd2/docs/library/using-your-tip-line/embeddable-forms.md
+
+Bluesky
+Paid Super Users can embed a Hush Line form on a site they control. Use the exact iframe snippet on the allowed HTTPS domain and keep tracking scripts off the page. If you can’t manage origin allowlists and Content Security Policy, link to your hosted Hush Line profile instead. Setup guide
