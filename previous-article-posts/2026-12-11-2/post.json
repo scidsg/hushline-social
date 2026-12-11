@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-11",
+  "weekday": "friday",
+  "publish_mode": "text",
+  "source": "Al Jazeera",
+  "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
+  "article_url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
+  "article_description": "UK gov&#039;t investigating claims that flaws in immigration systems in six countries let hacker access passport details.",
+  "article_image_url": "",
+  "article_published_at": "2026-12-11T18:50:38.000Z",
+  "relevance_score": 8,
+  "article_angle": "source-protection",
+  "content_key": "weekly-news-al-jazeera-prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak",
+  "headline": "Whistleblower-related reporting from Al Jazeera",
+  "subtext": "Al Jazeera reports: Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
+  "social": {
+    "bluesky": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak.\n\nRead the article from Al Jazeera\nhttps://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak.\n\nUK gov&#039;t investigating claims that flaws in immigration systems in six countries let hacker access passport details.\n\nRead the article from Al Jazeera\nhttps://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss\n\nGive people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak.\n\nSource protection starts before publication.\n\nRead the article from Al Jazeera\nhttps://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
