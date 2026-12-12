@@ -1,0 +1,36 @@
+{
+  "slot": "saturday",
+  "planned_date": "2026-12-12",
+  "screenshot_file": "artvandelay/auth-artvandelay-settings-replies-desktop-light-fold.png",
+  "content_key": "auth-artvandelay-settings-replies",
+  "content_format": "recipient_playbook",
+  "headline": "Set a reply window your team can keep",
+  "subtext": "Recipients and staff can compare the Waiting Status Text with real review times, account for coverage gaps, and update the reply window when the workflow changes.",
+  "image_alt_text": "Social graphic headed ‘Set a reply window your team can keep’ with the Hush Line Settings screen open to Message Statuses. The Waiting section shows a Status Text field telling senders their message was received, asking them to allow 24–72 hours for a reply, and saying they can return for an update, plus an Update Reply Text button.",
+  "social": {
+    "bluesky": "Does your Waiting Status Text match the time it takes to review a tip? Check normal review times, weekends, leave, and shared-inbox coverage. Recipients and staff can update the reply window in Settings > Message Statuses when the workflow changes.",
+    "linkedin": "Your Waiting message should promise only what your team can deliver.\n\nBefore publishing a reply window:\n\n1. Check how long incoming tips usually wait for a first review.\n2. Account for weekends, leave, and shared-inbox coverage.\n3. Write a time range your team can meet.\n4. Recheck the Status Text after staffing or process changes.\n\nIn Hush Line, recipients and staff set this message under Settings > Message Statuses. The sender sees it at the temporary address for their message.\n\nCompare your current Status Text with your last few review times, then update the reply window if they do not match.",
+    "mastodon": "If your Waiting Status Text says ‘24–72 hours,’ make sure that range matches how your team actually reviews tips.\n\nCheck normal review times, weekends, leave, and shared-inbox coverage. Update the wording after staffing or process changes. Recipients and staff can edit it in Settings > Message Statuses.\n\nCompare the current reply window with recent review times and revise it if they no longer match."
+  },
+  "rationale": "The only eligible screenshot is a documented cooldown fallback, so this post takes a distinct operational angle: maintaining an honest reply-time promise. It avoids the December 7 focus on no-email status updates and instead gives recipients and staff a repeatable check for review times, coverage gaps, and workflow changes. The screenshot supports the playbook with the visible Waiting Status Text and its 24–72-hour reply window.",
+  "source_pr_numbers": [],
+  "audience_scope": "recipient-shared",
+  "concept_key": "settings-replies",
+  "copy_brief": "Write for recipients and staff using Hush Line day to day, not for platform admins.",
+  "editorial_intent": {
+    "audience_scope": "recipient-shared",
+    "content_format": "recipient_playbook",
+    "content_format_label": "Recipient playbook",
+    "label": "Recipients and staff",
+    "reader_need": "Help a recipient or staff member improve a repeatable sensitive-intake workflow.",
+    "visual_role": "supporting_screenshot"
+  },
+  "matched_pull_requests": [],
+  "screen_key": "/settings/replies",
+  "template_name": "hushline-daily-desktop-template-2.html",
+  "theme": "light",
+  "title": "Settings - Message Statuses (artvandelay)",
+  "topic_family": "message-statuses",
+  "visual_selection_reason": "Selected screenshots only after choosing the Recipients and staff editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+  "viewport": "desktop"
+}

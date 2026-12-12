@@ -1,0 +1,36 @@
+Slot: saturday
+Planned date: 2026-12-12
+Template: hushline-daily-desktop-template-2.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/artvandelay/auth-artvandelay-settings-replies-desktop-light-fold.png
+Content key: auth-artvandelay-settings-replies
+Headline: Set a reply window your team can keep
+Subtext: Recipients and staff can compare the Waiting Status Text with real review times, account for coverage gaps, and update the reply window when the workflow changes.
+
+Image alt text
+Social graphic headed ‘Set a reply window your team can keep’ with the Hush Line Settings screen open to Message Statuses. The Waiting section shows a Status Text field telling senders their message was received, asking them to allow 24–72 hours for a reply, and saying they can return for an update, plus an Update Reply Text button.
+
+Social post copy
+
+LinkedIn (601/3000)
+Your Waiting message should promise only what your team can deliver.
+
+Before publishing a reply window:
+
+1. Check how long incoming tips usually wait for a first review.
+2. Account for weekends, leave, and shared-inbox coverage.
+3. Write a time range your team can meet.
+4. Recheck the Status Text after staffing or process changes.
+
+In Hush Line, recipients and staff set this message under Settings > Message Statuses. The sender sees it at the temporary address for their message.
+
+Compare your current Status Text with your last few review times, then update the reply window if they do not match.
+
+Mastodon (402/500)
+If your Waiting Status Text says ‘24–72 hours,’ make sure that range matches how your team actually reviews tips.
+
+Check normal review times, weekends, leave, and shared-inbox coverage. Update the wording after staffing or process changes. Recipients and staff can edit it in Settings > Message Statuses.
+
+Compare the current reply window with recent review times and revise it if they no longer match.
+
+Bluesky (248/300)
+Does your Waiting Status Text match the time it takes to review a tip? Check normal review times, weekends, leave, and shared-inbox coverage. Recipients and staff can update the reply window in Settings > Message Statuses when the workflow changes.
