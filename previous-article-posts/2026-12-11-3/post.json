@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-11",
+  "weekday": "friday",
+  "publish_mode": "text",
+  "source": "BBC News",
+  "title": "Who is 'ethical hacker' behind apparent passport details leak?",
+  "article_url": "https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss",
+  "article_description": "Passport details appearing to belong to the Duke and Duchess of Sussex, French President Emmanuel Macron, former UK PM Boris Johnson and others were leaked.",
+  "article_image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f9b/live/9d4c8510-f5a6-11f1-a11e-7d1d67700488.jpg",
+  "article_published_at": "2026-12-11T18:21:46.000Z",
+  "relevance_score": 8,
+  "article_angle": "source-protection",
+  "content_key": "weekly-news-bbc-news-who-is-ethical-hacker-behind-apparent-passport-details-leak",
+  "headline": "Whistleblower-related reporting from BBC News",
+  "subtext": "BBC News reports: Who is 'ethical hacker' behind apparent passport details leak?",
+  "social": {
+    "bluesky": "Who is 'ethical hacker' behind apparent passport details leak?\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Who is 'ethical hacker' behind apparent passport details leak?\n\nPassport details appearing to belong to the Duke and Duchess of Sussex, French President Emmanuel Macron, former UK PM Boris Johnson and others were leaked.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss\n\nGive people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Who is 'ethical hacker' behind apparent passport details leak?\n\nSource protection starts before publication.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
