@@ -1,0 +1,42 @@
+{
+  "slot": "sunday",
+  "planned_date": "2026-12-13",
+  "screenshot_file": "guest/guest-directory-verified-desktop-light-fold.png",
+  "content_key": "guest-directory-verified",
+  "content_format": "source_safety_checklist",
+  "headline": "Start with the response you need",
+  "subtext": "Use the Directory tabs to narrow your search by the result you want: legal guidance, public-interest coverage, or an established submission channel.",
+  "image_alt_text": "Social graphic headed “Start with the response you need” above a light-mode Hush Line Directory screenshot. The Verified tab is selected, with a search field, an explanation that Hush Line staff verified the account owners’ identities, and an example profile card. The graphic supports a checklist for narrowing a first-contact search by the response needed.",
+  "social": {
+    "bluesky": "Identify the response that would help before searching names.\n\nHush Line checklist:\n1. Name the goal.\n2. Use the matching Directory tab.\n3. Read Verified as an identity check, not an expertise ranking.\n4. Review the full profile.\n5. Keep the opening note focused.\n\nMake a short list.",
+    "linkedin": "Do not begin with a name. Begin with the response you are seeking.\n\nBefore contacting anyone through Hush Line:\n\n1. Write down the desired outcome: legal guidance, public-interest coverage, or a submission channel run by an organization.\n2. Select Attorneys, Journalists, SecureDrop, or GlobaLeaks according to that goal.\n3. If you use Verified, read the badge narrowly: Hush Line staff confirmed the account owner’s identity. It does not rank expertise or promise a particular response.\n4. Open the full profile to read the account owner’s description and any published instructions.\n5. Draft a short opening note about the response you are seeking. Leave unrelated identifying details out unless they become necessary.\n\nPick one outcome and use the matching tab to make a short list.",
+    "mastodon": "Start with the response you need, not a name.\n\nBefore contacting someone through Hush Line:\n\n1. Name the goal: legal guidance, public-interest coverage, or a submission channel run by an organization.\n2. Select the matching Directory tab.\n3. Read Verified as identity confirmation by Hush Line staff, not an expertise ranking.\n4. Review the full profile and any published instructions.\n5. Keep the opening note focused on the response you want.\n\nPick one outcome and make a short list."
+  },
+  "rationale": "The cooldown fallback screenshot supports a new outcome-first source checklist. Unlike the recent posts about access without an account or checking whether a recipient fits, this post helps visitors define the response they want, interpret Verified narrowly, and make a short list. The copy stays public-facing and avoids unsupported safety claims.",
+  "source_pr_numbers": [],
+  "audience_scope": "public",
+  "concept_key": "directory-verified",
+  "copy_brief": "Write for sources and public users evaluating or using Hush Line.",
+  "editorial_intent": {
+    "audience_scope": "public",
+    "content_format": "source_safety_checklist",
+    "content_format_label": "Source safety checklist",
+    "label": "Public sources and visitors",
+    "reader_need": "Help someone decide whether Hush Line is the right place to make safe first contact or find a trusted recipient.",
+    "visual_role": "supporting_screenshot"
+  },
+  "matched_pull_requests": [
+    {
+      "merged_at": "2026-10-10T20:51:13Z",
+      "number": 2472,
+      "title": "Confirm only verified digest-pinned production release runs"
+    }
+  ],
+  "screen_key": "directory-index",
+  "template_name": "hushline-daily-desktop-template.html",
+  "theme": "light",
+  "title": "Directory - Verified",
+  "topic_family": "directory",
+  "visual_selection_reason": "Selected screenshots only after choosing the Public sources and visitors editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+  "viewport": "desktop"
+}
