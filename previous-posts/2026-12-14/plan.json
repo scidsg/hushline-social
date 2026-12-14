@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-14",
+  "post": {
+    "slot": "monday",
+    "planned_date": "2026-12-14",
+    "screenshot_file": "artvandelay/auth-artvandelay-tools-email-validation-status-valid-desktop-light-fold.png",
+    "content_key": "auth-artvandelay-tools-email-validation-status-valid",
+    "content_format": "workflow_teardown",
+    "headline": "Make an email check easy to hand off",
+    "subtext": "Recipients and staff can validate raw email headers, read the narrow result, and download a report for the next authorized reviewer.",
+    "image_alt_text": "Social graphic titled “Make an email check easy to hand off.” It shows the light-mode Hush Line Email Validation tool with a Raw Email Headers field, followed by Validate Headers and Download Report buttons. The Validation Summary below has a green check and says the email appears to originate from the stated sender.",
+    "social": {
+      "bluesky": "Make an uncertain email review easier to hand off. Paste Raw Email Headers into Hush Line Email Validation, run the check, read the narrow origin result, then Download Report for an authorized colleague. Record what still needs review before you pass it on.",
+      "linkedin": "A second reviewer should not have to rerun an email check just to learn what the first person saw.\n\nFor recipients and staff reviewing an uncertain email in Hush Line:\n\n1. Copy the Raw Email Headers into Email Validation. Keep the message body and attachments out of this field.\n2. Select Validate Headers.\n3. Read the Validation Summary as a narrow check of DKIM, SPF, and DMARC—not a verdict on every claim in the email.\n4. Select Download Report so an authorized colleague can see the result without repeating the work.\n5. Store the report with your protected review notes and record what still needs checking.\n\nBefore the next handoff, agree on who downloads the report and where authorized staff will find it.",
+      "mastodon": "An email review should be easy for an authorized colleague to continue. In Hush Line, recipients and staff can paste Raw Email Headers into Email Validation, select Validate Headers, read the DKIM/SPF/DMARC summary, and Download Report. The result is a narrow origin check, not proof of every claim. Decide where your team stores the report and note what still needs review before handing it off."
+    },
+    "rationale": "The shortlist is a documented cooldown fallback. Email Validation provides the most distinct workflow angle: preserving the result for an authorized handoff. This differs from the December 8 warning about overreading a passing result by walking recipients and staff through Raw Email Headers, Validate Headers, Validation Summary, and Download Report. The closing action asks the team to assign report ownership and a protected storage location.",
+    "source_pr_numbers": [],
+    "audience_scope": "recipient-shared",
+    "concept_key": "tools-email-validation-status-valid",
+    "copy_brief": "Write for recipients and staff using Hush Line day to day, not for platform admins.",
+    "editorial_intent": {
+      "audience_scope": "recipient-shared",
+      "content_format": "workflow_teardown",
+      "content_format_label": "Workflow teardown",
+      "label": "Recipients and staff",
+      "reader_need": "Help a recipient or staff member improve a repeatable sensitive-intake workflow.",
+      "visual_role": "supporting_screenshot"
+    },
+    "matched_pull_requests": [
+      {
+        "merged_at": "2026-10-14T05:12:43Z",
+        "number": 2478,
+        "title": "Show security-key actions without backend status messages"
+      }
+    ],
+    "screen_key": "/email-headers",
+    "template_name": "hushline-daily-desktop-template-2.html",
+    "theme": "light",
+    "title": "Tools - Email Validation status: appears valid (artvandelay)",
+    "topic_family": "email-headers",
+    "visual_selection_reason": "Selected screenshots only after choosing the Recipients and staff editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+    "viewport": "desktop"
+  },
+  "summary": "One workflow teardown for recipients and staff about turning an email header check into a clear handoff for the next authorized reviewer.",
+  "critic": {
+    "blocked": false,
+    "criteria": [
+      {
+        "id": "topic_freshness",
+        "label": "Topic freshness",
+        "max_score": 2,
+        "rationale": "Topic family email-headers is fresh against the recent archive.",
+        "score": 2
+      },
+      {
+        "id": "hook_freshness",
+        "label": "Hook freshness",
+        "max_score": 2,
+        "rationale": "Opening hook is distinct from recent archive hooks.",
+        "score": 2
+      },
+      {
+        "id": "format_novelty",
+        "label": "Format novelty",
+        "max_score": 2,
+        "rationale": "Format workflow_teardown is not overused in the recent archive.",
+        "score": 2
+      },
+      {
+        "id": "audience_specificity",
+        "label": "Audience specificity",
+        "max_score": 2,
+        "rationale": "Copy contains 4 signal(s) for recipient-shared.",
+        "score": 2
+      },
+      {
+        "id": "concrete_reader_value",
+        "label": "Concrete reader value",
+        "max_score": 2,
+        "rationale": "Copy gives 6 concrete action/value signal(s).",
+        "score": 2
+      },
+      {
+        "id": "hushline_relevance",
+        "label": "Hush Line relevance",
+        "max_score": 2,
+        "rationale": "Copy is tied to Hush Line or a concrete Hush Line surface.",
+        "score": 2
+      },
+      {
+        "id": "cta_freshness",
+        "label": "CTA freshness",
+        "max_score": 2,
+        "rationale": "CTA pattern is fresh against the configured CTA cooldown.",
+        "score": 2
+      },
+      {
+        "id": "safety_compliance",
+        "label": "Safety and compliance",
+        "max_score": 2,
+        "rationale": "Copy avoids unsupported safety, anonymity, and recency claims.",
+        "score": 2
+      }
+    ],
+    "failed_criteria": [],
+    "max_score": 16,
+    "passed": true,
+    "rationale": "Topic freshness: Topic family email-headers is fresh against the recent archive. Hook freshness: Opening hook is distinct from recent archive hooks. Format novelty: Format workflow_teardown is not overused in the recent archive. Audience specificity: Copy contains 4 signal(s) for recipient-shared. Concrete reader value: Copy gives 6 concrete action/value signal(s). Hush Line relevance: Copy is tied to Hush Line or a concrete Hush Line surface. CTA freshness: CTA pattern is fresh against the configured CTA cooldown. Safety and compliance: Copy avoids unsupported safety, anonymity, and recency claims.",
+    "score": 16,
+    "threshold": 12
+  }
+}

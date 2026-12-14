@@ -1,0 +1,31 @@
+Slot: monday
+Planned date: 2026-12-14
+Template: hushline-daily-desktop-template-2.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/artvandelay/auth-artvandelay-tools-email-validation-status-valid-desktop-light-fold.png
+Content key: auth-artvandelay-tools-email-validation-status-valid
+Headline: Make an email check easy to hand off
+Subtext: Recipients and staff can validate raw email headers, read the narrow result, and download a report for the next authorized reviewer.
+
+Image alt text
+Social graphic titled “Make an email check easy to hand off.” It shows the light-mode Hush Line Email Validation tool with a Raw Email Headers field, followed by Validate Headers and Download Report buttons. The Validation Summary below has a green check and says the email appears to originate from the stated sender.
+
+Social post copy
+
+LinkedIn (714/3000)
+A second reviewer should not have to rerun an email check just to learn what the first person saw.
+
+For recipients and staff reviewing an uncertain email in Hush Line:
+
+1. Copy the Raw Email Headers into Email Validation. Keep the message body and attachments out of this field.
+2. Select Validate Headers.
+3. Read the Validation Summary as a narrow check of DKIM, SPF, and DMARC—not a verdict on every claim in the email.
+4. Select Download Report so an authorized colleague can see the result without repeating the work.
+5. Store the report with your protected review notes and record what still needs checking.
+
+Before the next handoff, agree on who downloads the report and where authorized staff will find it.
+
+Mastodon (396/500)
+An email review should be easy for an authorized colleague to continue. In Hush Line, recipients and staff can paste Raw Email Headers into Email Validation, select Validate Headers, read the DKIM/SPF/DMARC summary, and Download Report. The result is a narrow origin check, not proof of every claim. Decide where your team stores the report and note what still needs review before handing it off.
+
+Bluesky (257/300)
+Make an uncertain email review easier to hand off. Paste Raw Email Headers into Hush Line Email Validation, run the check, read the narrow origin result, then Download Report for an authorized colleague. Record what still needs review before you pass it on.
