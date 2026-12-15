@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-15
+Publish mode: text
+Source: ABC News
+Article URL: https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996
+Content key: weekly-news-abc-news-judge-dismisses-classified-leaks-charges-against-former-fbi-director-james-
+Headline: Whistleblower-related reporting from ABC News
+Subtext: ABC News reports: Judge dismisses classified leaks charges against former FBI Director James Comey
+
+Social post copy
+
+LinkedIn (495/3000)
+Judge dismisses classified leaks charges against former FBI Director James Comey.
+
+A judge has tossed charges the Justice Department sought to file against former FBI Director James Comey related to alleged leaks of classified information in 2016.
+
+Read the article from ABC News
+https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996
+
+Give people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (316/500)
+Judge dismisses classified leaks charges against former FBI Director James Comey.
+
+Source protection starts before publication.
+
+Read the article from ABC News
+https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (270/300)
+Judge dismisses classified leaks charges against former FBI Director James Comey.
+
+Read the article from ABC News
+https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996
+
+Sign up for Hush Line at https://hushline.app.

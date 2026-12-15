@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-15",
+  "weekday": "tuesday",
+  "publish_mode": "text",
+  "source": "ABC News",
+  "title": "Judge dismisses classified leaks charges against former FBI Director James Comey",
+  "article_url": "https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996",
+  "article_description": "A judge has tossed charges the Justice Department sought to file against former FBI Director James Comey related to alleged leaks of classified information in 2016.",
+  "article_image_url": "https://s.abcnews.com/images/US/james-comey-1-ap-gmh-261214_1797281972961_hpMain_4x3t_384.jpg",
+  "article_published_at": "2026-12-15T12:46:59.000Z",
+  "relevance_score": 8,
+  "article_angle": "source-protection",
+  "content_key": "weekly-news-abc-news-judge-dismisses-classified-leaks-charges-against-former-fbi-director-james-",
+  "headline": "Whistleblower-related reporting from ABC News",
+  "subtext": "ABC News reports: Judge dismisses classified leaks charges against former FBI Director James Comey",
+  "social": {
+    "bluesky": "Judge dismisses classified leaks charges against former FBI Director James Comey.\n\nRead the article from ABC News\nhttps://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Judge dismisses classified leaks charges against former FBI Director James Comey.\n\nA judge has tossed charges the Justice Department sought to file against former FBI Director James Comey related to alleged leaks of classified information in 2016.\n\nRead the article from ABC News\nhttps://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996\n\nGive people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Judge dismisses classified leaks charges against former FBI Director James Comey.\n\nSource protection starts before publication.\n\nRead the article from ABC News\nhttps://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
