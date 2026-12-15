@@ -1,0 +1,36 @@
+{
+  "slot": "tuesday",
+  "planned_date": "2026-12-15",
+  "screenshot_file": "artvandelay/auth-artvandelay-settings-notifications-desktop-light-fold.png",
+  "content_key": "auth-artvandelay-settings-notifications",
+  "content_format": "design_principle",
+  "headline": "Keep the notification list private",
+  "subtext": "Recipients and staff can keep email recipients off the public tip line, use Hush Line inbox notifications, and decide whether email includes encrypted tip contents.",
+  "image_alt_text": "Light-mode Hush Line social graphic titled \"Keep the notification list private.\" The supporting screenshot shows Settings > Notifications with Tip Notifications turned on, a note that notification recipient addresses stay private and are never shown on the public tip line, and three enabled email recipients with PGP keys configured.",
+  "social": {
+    "bluesky": "Tip alerts are an internal team choice, not a public contact list. Hush Line recipients and staff can choose inbox and email notifications, keep email recipients off the public tip line, and decide whether email includes encrypted tip contents. Record who checks each place.",
+    "linkedin": "The people who receive tip alerts do not need to be listed on the public tip line.\n\nThat separation matters for teams that share sensitive intake. The public tip line is for sources. Settings > Notifications is for recipients and staff deciding how the team learns about a new tip.\n\nRecipients can choose Hush Line inbox notifications, private email notifications, and whether email includes encrypted tip contents. Each email recipient can have a PGP key, while the addresses remain hidden from the public tip line.\n\nA newsroom, law office, school, or nonprofit can give staff clear notification duties without publishing their email addresses to sources.\n\nAssign each notification address to someone who will review it, then record that responsibility in the team’s intake instructions.",
+    "mastodon": "Tip alerts are an internal team choice, not a public contact list.\n\nHush Line recipients and staff can choose Hush Line inbox notifications, private email notifications, and whether email includes encrypted tip contents. Email recipient addresses are never shown on the public tip line, and each can have a PGP key.\n\nAssign each notification address to someone who will review it, then record that responsibility in the team’s intake instructions."
+  },
+  "rationale": "All three candidates are cooldown fallbacks. Notifications is the least repetitive option: it has one concept-key violation and one recent archive use, while Message Statuses and Advanced each have both topic-family and concept-key violations and two recent uses. This design-principle post uses a fresh angle grounded in the visible privacy note: the public tip line and the private notification recipient list serve different people. It still names the required inbox, email, and encrypted-content choices, then closes with a new action for assigning and documenting review responsibility.",
+  "source_pr_numbers": [],
+  "audience_scope": "recipient-shared",
+  "concept_key": "settings-notifications",
+  "copy_brief": "Write for recipients and staff using Hush Line day to day, not for platform admins.",
+  "editorial_intent": {
+    "audience_scope": "recipient-shared",
+    "content_format": "design_principle",
+    "content_format_label": "Design principle",
+    "label": "Recipients and staff",
+    "reader_need": "Help a recipient or staff member improve a repeatable sensitive-intake workflow.",
+    "visual_role": "supporting_screenshot"
+  },
+  "matched_pull_requests": [],
+  "screen_key": "/settings/notifications",
+  "template_name": "hushline-daily-desktop-template.html",
+  "theme": "light",
+  "title": "Settings - Notifications (artvandelay)",
+  "topic_family": "notifications",
+  "visual_selection_reason": "Selected screenshots only after choosing the Recipients and staff editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+  "viewport": "desktop"
+}

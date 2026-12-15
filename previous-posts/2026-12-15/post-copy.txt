@@ -1,0 +1,33 @@
+Slot: tuesday
+Planned date: 2026-12-15
+Template: hushline-daily-desktop-template.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/artvandelay/auth-artvandelay-settings-notifications-desktop-light-fold.png
+Content key: auth-artvandelay-settings-notifications
+Headline: Keep the notification list private
+Subtext: Recipients and staff can keep email recipients off the public tip line, use Hush Line inbox notifications, and decide whether email includes encrypted tip contents.
+
+Image alt text
+Light-mode Hush Line social graphic titled "Keep the notification list private." The supporting screenshot shows Settings > Notifications with Tip Notifications turned on, a note that notification recipient addresses stay private and are never shown on the public tip line, and three enabled email recipients with PGP keys configured.
+
+Social post copy
+
+LinkedIn (788/3000)
+The people who receive tip alerts do not need to be listed on the public tip line.
+
+That separation matters for teams that share sensitive intake. The public tip line is for sources. Settings > Notifications is for recipients and staff deciding how the team learns about a new tip.
+
+Recipients can choose Hush Line inbox notifications, private email notifications, and whether email includes encrypted tip contents. Each email recipient can have a PGP key, while the addresses remain hidden from the public tip line.
+
+A newsroom, law office, school, or nonprofit can give staff clear notification duties without publishing their email addresses to sources.
+
+Assign each notification address to someone who will review it, then record that responsibility in the team’s intake instructions.
+
+Mastodon (447/500)
+Tip alerts are an internal team choice, not a public contact list.
+
+Hush Line recipients and staff can choose Hush Line inbox notifications, private email notifications, and whether email includes encrypted tip contents. Email recipient addresses are never shown on the public tip line, and each can have a PGP key.
+
+Assign each notification address to someone who will review it, then record that responsibility in the team’s intake instructions.
+
+Bluesky (274/300)
+Tip alerts are an internal team choice, not a public contact list. Hush Line recipients and staff can choose inbox and email notifications, keep email recipients off the public tip line, and decide whether email includes encrypted tip contents. Record who checks each place.
