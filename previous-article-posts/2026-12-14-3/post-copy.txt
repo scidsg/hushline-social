@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-14
+Publish mode: text
+Source: The New York Times
+Article URL: https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html
+Content key: weekly-news-the-new-york-times-judge-deals-blow-to-justice-dept-effort-to-indict-james-comey-ove
+Headline: Whistleblower-related reporting from The New York Times
+Subtext: The New York Times reports: Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks
+
+Social post copy
+
+LinkedIn (479/3000)
+Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks.
+
+By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents.
+
+Read the article from The New York Times
+https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html
+
+Make your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (290/500)
+Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks.
+
+Source protection starts before publication.
+
+Read the article from The New York Times
+https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (244/300)
+Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks.
+
+Read the article from The New York Times
+https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html
+
+Sign up for Hush Line at https://hushline.app.
