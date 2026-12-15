@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-15",
+  "weekday": "tuesday",
+  "publish_mode": "text",
+  "source": "The Guardian",
+  "title": "Judge dismisses Trump officials’ classified leak charges against James Comey",
+  "article_url": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations",
+  "article_description": "Justice department’s ‘criminal information’ filing over 2016 leak fell outside of statute of limitations, says district judge A US federal judge has dismissed an attempt to press criminal charges against James Comey for leaking classified information in the latest setback to Donald Trump’s long-running vendetta against the former Federal Bureau of Investigation chief. US district judge Trevor McFadden ruled that the Department of Justice’s “criminal information” filing over a leak that occurred in October 2016 before Trump was president fell outside the statute of limitations. Continue reading...",
+  "article_image_url": "",
+  "article_published_at": "2026-12-14T22:09:26.000Z",
+  "relevance_score": 11,
+  "article_angle": "enforcement",
+  "content_key": "weekly-news-the-guardian-judge-dismisses-trump-officials-classified-leak-charges-against-james-c",
+  "headline": "Whistleblower-related reporting from The Guardian",
+  "subtext": "The Guardian reports: Judge dismisses Trump officials’ classified leak charges against James Comey",
+  "social": {
+    "bluesky": "Judge dismisses Trump officials’ classified leak charges against James Comey.\n\nRead the article from The Guardian\nhttps://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Judge dismisses Trump officials’ classified leak charges against James Comey.\n\nJustice department’s ‘criminal information’ filing over 2016 leak fell outside of statute of limitations, says district judge A US federal judge has dismissed an attempt to press criminal charges against James Comey...\n\nRead the article from The Guardian\nhttps://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations\n\nGive people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Judge dismisses Trump officials’ classified leak charges against James Comey.\n\nOversight depends on people being able to bring evidence forward safely.\n\nRead the article from The Guardian\nhttps://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}

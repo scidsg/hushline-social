@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-15
+Publish mode: text
+Source: The Guardian
+Article URL: https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations
+Content key: weekly-news-the-guardian-judge-dismisses-trump-officials-classified-leak-charges-against-james-c
+Headline: Whistleblower-related reporting from The Guardian
+Subtext: The Guardian reports: Judge dismisses Trump officials’ classified leak charges against James Comey
+
+Social post copy
+
+LinkedIn (533/3000)
+Judge dismisses Trump officials’ classified leak charges against James Comey.
+
+Justice department’s ‘criminal information’ filing over 2016 leak fell outside of statute of limitations, says district judge A US federal judge has dismissed an attempt to press criminal charges against James Comey...
+
+Read the article from The Guardian
+https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations
+
+Give people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (328/500)
+Judge dismisses Trump officials’ classified leak charges against James Comey.
+
+Oversight depends on people being able to bring evidence forward safely.
+
+Read the article from The Guardian
+https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (254/300)
+Judge dismisses Trump officials’ classified leak charges against James Comey.
+
+Read the article from The Guardian
+https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations
+
+Sign up for Hush Line at https://hushline.app.
