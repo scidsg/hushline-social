@@ -1,0 +1,36 @@
+Slot: verified-user-weekly
+Planned date: 2026-12-16
+Verified user: @ajvicens
+User link: https://tips.hushline.app/to/ajvicens
+Source: https://tips.hushline.app/directory/users.json
+Editorial format: From the directory (from_the_directory)
+Opening line: From the verified Hush Line directory: AJ Vicens.
+Headline: AJ Vicens
+Subtext: AJ covers cybercrime, nation-state threats, and intelligence matters for Reuters. Signal: ajvicens.57
+
+Image alt text
+A social card featuring verified Hush Line user AJ Vicens, their bio, their tip line URL, and a QR code that links to the same URL.
+
+Social post copy
+
+LinkedIn (218/3000)
+From the verified Hush Line directory: AJ Vicens.
+
+AJ Vicens covers cybercrime, nation-state threats, and intelligence matters for Reuters. Signal: ajvicens.57.
+
+Open the profile: https://tips.hushline.app/to/ajvicens.
+
+Mastodon (218/500)
+From the verified Hush Line directory: AJ Vicens.
+
+AJ Vicens covers cybercrime, nation-state threats, and intelligence matters for Reuters. Signal: ajvicens.57.
+
+Open the profile: https://tips.hushline.app/to/ajvicens.
+
+Bluesky (196/300)
+From the verified Hush Line directory: AJ Vicens.
+
+AJ Vicens covers cybercrime, nation-state threats, and intelligence matters for Reuters.
+
+Open the profile: https://tips.hushline.app/to/ajvicens
+

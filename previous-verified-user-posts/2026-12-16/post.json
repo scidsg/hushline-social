@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-16",
+  "display_name": "AJ Vicens",
+  "editorial_format_label": "From the directory",
+  "headline": "AJ Vicens",
+  "image_alt_text": "A social card featuring verified Hush Line user AJ Vicens, their bio, their tip line URL, and a QR code that links to the same URL.",
+  "opening_line": "From the verified Hush Line directory: AJ Vicens.",
+  "planned_date": "2026-12-16",
+  "primary_username": "ajvicens",
+  "qr_code_file": "verified-user-qr.png",
+  "social": {
+    "bluesky": "From the verified Hush Line directory: AJ Vicens.\n\nAJ Vicens covers cybercrime, nation-state threats, and intelligence matters for Reuters.\n\nOpen the profile: https://tips.hushline.app/to/ajvicens",
+    "linkedin": "From the verified Hush Line directory: AJ Vicens.\n\nAJ Vicens covers cybercrime, nation-state threats, and intelligence matters for Reuters. Signal: ajvicens.57.\n\nOpen the profile: https://tips.hushline.app/to/ajvicens.",
+    "mastodon": "From the verified Hush Line directory: AJ Vicens.\n\nAJ Vicens covers cybercrime, nation-state threats, and intelligence matters for Reuters. Signal: ajvicens.57.\n\nOpen the profile: https://tips.hushline.app/to/ajvicens."
+  },
+  "slot": "verified-user-weekly",
+  "source": "https://tips.hushline.app/directory/users.json",
+  "subtext": "AJ covers cybercrime, nation-state threats, and intelligence matters for Reuters. Signal: ajvicens.57",
+  "user_link": "https://tips.hushline.app/to/ajvicens",
+  "user_url": "https://tips.hushline.app/to/ajvicens",
+  "verified_user_format": "from_the_directory"
+}
