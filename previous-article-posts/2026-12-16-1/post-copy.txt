@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-16
+Publish mode: text
+Source: CBS News
+Article URL: https://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/
+Content key: weekly-news-cbs-news-u-k-probes-leak-of-envoy-039-s-criticism-of-trump-putin-relationship
+Headline: Whistleblower-related reporting from CBS News
+Subtext: CBS News reports: U.K. probes leak of envoy&#039;s criticism of Trump-Putin relationship
+
+Social post copy
+
+LinkedIn (425/3000)
+U.K. probes leak of envoy&#039;s criticism of Trump-Putin relationship.
+
+U.K. Prime Minister Andy Burnham was attending the G20 summit of world leaders in Miami when the leaked note emerged.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/
+
+Set up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (310/500)
+U.K. probes leak of envoy&#039;s criticism of Trump-Putin relationship.
+
+Source protection starts before publication.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (264/300)
+U.K. probes leak of envoy&#039;s criticism of Trump-Putin relationship.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/
+
+Sign up for Hush Line at https://hushline.app.

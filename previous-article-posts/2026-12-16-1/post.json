@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-16",
+  "weekday": "wednesday",
+  "publish_mode": "text",
+  "source": "CBS News",
+  "title": "U.K. probes leak of envoy&#039;s criticism of Trump-Putin relationship",
+  "article_url": "https://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/",
+  "article_description": "U.K. Prime Minister Andy Burnham was attending the G20 summit of world leaders in Miami when the leaked note emerged.",
+  "article_image_url": "",
+  "article_published_at": "2026-12-16T15:53:17.000Z",
+  "relevance_score": 8,
+  "article_angle": "source-protection",
+  "content_key": "weekly-news-cbs-news-u-k-probes-leak-of-envoy-039-s-criticism-of-trump-putin-relationship",
+  "headline": "Whistleblower-related reporting from CBS News",
+  "subtext": "CBS News reports: U.K. probes leak of envoy&#039;s criticism of Trump-Putin relationship",
+  "social": {
+    "bluesky": "U.K. probes leak of envoy&#039;s criticism of Trump-Putin relationship.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "U.K. probes leak of envoy&#039;s criticism of Trump-Putin relationship.\n\nU.K. Prime Minister Andy Burnham was attending the G20 summit of world leaders in Miami when the leaked note emerged.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/\n\nSet up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "U.K. probes leak of envoy&#039;s criticism of Trump-Putin relationship.\n\nSource protection starts before publication.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
