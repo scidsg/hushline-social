@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-16",
+  "post": {
+    "slot": "wednesday",
+    "planned_date": "2026-12-16",
+    "screenshot_file": "artvandelay/auth-artvandelay-settings-replies-desktop-light-fold.png",
+    "content_key": "auth-artvandelay-settings-replies",
+    "content_format": "mistake_to_avoid",
+    "headline": "Do not put disclosure details in status text",
+    "subtext": "Recipients can use a general acknowledgement for every source without naming a person, place, allegation, or document.",
+    "image_alt_text": "Social graphic headed ‘Do not put disclosure details in status text’ beside a light-mode Hush Line Settings screen open to Message Statuses. The Waiting section shows a Status Text box with a general received-message acknowledgement, a 24–72 hour response range, directions to return for an update, and an Update Reply Text button.",
+    "social": {
+      "bluesky": "Do not use Waiting Status Text to summarize a disclosure. Recipients can use a general acknowledgement and omit names, places, allegations, and document descriptions. Before saving, read the entry as if any source could see it. Remove identifying details.",
+      "linkedin": "Do not turn the Waiting Status Text into a summary of a disclosure.\n\nThat field is meant for people who contact a recipient. Names, places, allegations, and document descriptions do not belong in it.\n\nUse Settings > Message Statuses for general information: acknowledge that the disclosure arrived and describe the steps during handling. Handle specific details only through your established intake procedure.\n\nBefore saving, read the entry as if any source could see it. Remove every detail that identifies a person or the report itself.",
+      "mastodon": "Waiting Status Text must not summarize a disclosure. Names, places, allegations, and document descriptions do not belong in this field.\n\nRecipients can use Settings > Message Statuses for a general acknowledgement and handle specific details through their established intake procedure.\n\nBefore saving, read the entry as if any source could see it. Remove anything that identifies a person or the report itself."
+    },
+    "rationale": "The required screenshot is a cooldown fallback, so this mistake-to-avoid post takes a distinct privacy and intake-hygiene angle. It does not revisit reply-time accuracy or the temporary status address. Instead, it warns recipients against placing disclosure-specific details in reusable Waiting Status Text and gives a concrete pre-publication check. The screenshot supports the advice by showing the editable Message Statuses field with general wording.",
+    "source_pr_numbers": [],
+    "audience_scope": "recipient-shared",
+    "concept_key": "settings-replies",
+    "copy_brief": "Write for recipients and staff using Hush Line day to day, not for platform admins.",
+    "editorial_intent": {
+      "audience_scope": "recipient-shared",
+      "content_format": "mistake_to_avoid",
+      "content_format_label": "Mistake to avoid",
+      "label": "Recipients and staff",
+      "reader_need": "Help a recipient or staff member improve a repeatable sensitive-intake workflow.",
+      "visual_role": "supporting_screenshot"
+    },
+    "matched_pull_requests": [],
+    "screen_key": "/settings/replies",
+    "template_name": "hushline-daily-desktop-template-2.html",
+    "theme": "light",
+    "title": "Settings - Message Statuses (artvandelay)",
+    "topic_family": "message-statuses",
+    "visual_selection_reason": "Selected screenshots only after choosing the Recipients and staff editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+    "viewport": "desktop"
+  },
+  "summary": "One mistake-to-avoid post helps recipients prevent disclosure-specific details from entering reusable Waiting Status Text.",
+  "critic": {
+    "blocked": false,
+    "criteria": [
+      {
+        "id": "topic_freshness",
+        "label": "Topic freshness",
+        "max_score": 2,
+        "rationale": "Topic family message-statuses appeared recently but not in the last two posts.",
+        "score": 1
+      },
+      {
+        "id": "hook_freshness",
+        "label": "Hook freshness",
+        "max_score": 2,
+        "rationale": "Opening hook is distinct from recent archive hooks.",
+        "score": 2
+      },
+      {
+        "id": "format_novelty",
+        "label": "Format novelty",
+        "max_score": 2,
+        "rationale": "Format mistake_to_avoid is not overused in the recent archive.",
+        "score": 2
+      },
+      {
+        "id": "audience_specificity",
+        "label": "Audience specificity",
+        "max_score": 2,
+        "rationale": "Copy contains 3 signal(s) for recipient-shared.",
+        "score": 2
+      },
+      {
+        "id": "concrete_reader_value",
+        "label": "Concrete reader value",
+        "max_score": 2,
+        "rationale": "Copy gives 2 concrete action/value signal(s).",
+        "score": 2
+      },
+      {
+        "id": "hushline_relevance",
+        "label": "Hush Line relevance",
+        "max_score": 2,
+        "rationale": "Copy is tied to Hush Line or a concrete Hush Line surface.",
+        "score": 2
+      },
+      {
+        "id": "cta_freshness",
+        "label": "CTA freshness",
+        "max_score": 2,
+        "rationale": "CTA pattern is fresh against the configured CTA cooldown.",
+        "score": 2
+      },
+      {
+        "id": "safety_compliance",
+        "label": "Safety and compliance",
+        "max_score": 2,
+        "rationale": "Copy avoids unsupported safety, anonymity, and recency claims.",
+        "score": 2
+      }
+    ],
+    "failed_criteria": [],
+    "max_score": 16,
+    "passed": true,
+    "rationale": "Topic freshness: Topic family message-statuses appeared recently but not in the last two posts. Hook freshness: Opening hook is distinct from recent archive hooks. Format novelty: Format mistake_to_avoid is not overused in the recent archive. Audience specificity: Copy contains 3 signal(s) for recipient-shared. Concrete reader value: Copy gives 2 concrete action/value signal(s). Hush Line relevance: Copy is tied to Hush Line or a concrete Hush Line surface. CTA freshness: CTA pattern is fresh against the configured CTA cooldown. Safety and compliance: Copy avoids unsupported safety, anonymity, and recency claims.",
+    "score": 15,
+    "threshold": 12
+  }
+}

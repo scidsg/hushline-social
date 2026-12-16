@@ -1,0 +1,31 @@
+Slot: wednesday
+Planned date: 2026-12-16
+Template: hushline-daily-desktop-template-2.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/artvandelay/auth-artvandelay-settings-replies-desktop-light-fold.png
+Content key: auth-artvandelay-settings-replies
+Headline: Do not put disclosure details in status text
+Subtext: Recipients can use a general acknowledgement for every source without naming a person, place, allegation, or document.
+
+Image alt text
+Social graphic headed ‘Do not put disclosure details in status text’ beside a light-mode Hush Line Settings screen open to Message Statuses. The Waiting section shows a Status Text box with a general received-message acknowledgement, a 24–72 hour response range, directions to return for an update, and an Update Reply Text button.
+
+Social post copy
+
+LinkedIn (538/3000)
+Do not turn the Waiting Status Text into a summary of a disclosure.
+
+That field is meant for people who contact a recipient. Names, places, allegations, and document descriptions do not belong in it.
+
+Use Settings > Message Statuses for general information: acknowledge that the disclosure arrived and describe the steps during handling. Handle specific details only through your established intake procedure.
+
+Before saving, read the entry as if any source could see it. Remove every detail that identifies a person or the report itself.
+
+Mastodon (410/500)
+Waiting Status Text must not summarize a disclosure. Names, places, allegations, and document descriptions do not belong in this field.
+
+Recipients can use Settings > Message Statuses for a general acknowledgement and handle specific details through their established intake procedure.
+
+Before saving, read the entry as if any source could see it. Remove anything that identifies a person or the report itself.
+
+Bluesky (255/300)
+Do not use Waiting Status Text to summarize a disclosure. Recipients can use a general acknowledgement and omit names, places, allegations, and document descriptions. Before saving, read the entry as if any source could see it. Remove identifying details.
