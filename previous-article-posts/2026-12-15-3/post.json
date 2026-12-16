@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-15",
+  "weekday": "tuesday",
+  "publish_mode": "text",
+  "source": "NBC News",
+  "title": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
+  "article_url": "https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804",
+  "article_description": "WASHINGTON — A federal grand jury in the nation’s capital refused to indict James Comey on Friday over what the Trump administration claimed was an illegal leak to the press when Comey was FBI director in 2016, an official revealed in federal court on Tuesday.",
+  "article_image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-04/260430-james-comey-vl-307p-2a39f0.jpg",
+  "article_published_at": "2026-12-15T22:32:32.000Z",
+  "relevance_score": 8,
+  "article_angle": "source-protection",
+  "content_key": "weekly-news-nbc-news-grand-jury-refused-to-indict-james-comey-in-doj-case-tossed-by-judge-offici",
+  "headline": "Whistleblower-related reporting from NBC News",
+  "subtext": "NBC News reports: Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
+  "social": {
+    "bluesky": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say.\n\nRead the article from NBC News\nhttps://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say.\n\nWASHINGTON — A federal grand jury in the nation’s capital refused to indict James Comey on Friday over what the Trump administration claimed was an illegal leak to the press when Comey was FBI director in 2016, an...\n\nRead the article from NBC News\nhttps://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804\n\nGive people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say.\n\nSource protection starts before publication.\n\nRead the article from NBC News\nhttps://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}

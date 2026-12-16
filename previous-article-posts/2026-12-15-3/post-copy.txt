@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-15
+Publish mode: text
+Source: NBC News
+Article URL: https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804
+Content key: weekly-news-nbc-news-grand-jury-refused-to-indict-james-comey-in-doj-case-tossed-by-judge-offici
+Headline: Whistleblower-related reporting from NBC News
+Subtext: NBC News reports: Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say
+
+Social post copy
+
+LinkedIn (574/3000)
+Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say.
+
+WASHINGTON — A federal grand jury in the nation’s capital refused to indict James Comey on Friday over what the Trump administration claimed was an illegal leak to the press when Comey was FBI director in 2016, an...
+
+Read the article from NBC News
+https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804
+
+Give people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (343/500)
+Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say.
+
+Source protection starts before publication.
+
+Read the article from NBC News
+https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (297/300)
+Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say.
+
+Read the article from NBC News
+https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804
+
+Sign up for Hush Line at https://hushline.app.
