@@ -1,0 +1,31 @@
+Slot: thursday
+Planned date: 2026-12-17
+Template: hushline-daily-desktop-template.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/artvandelay/auth-artvandelay-settings-advanced-desktop-light-fold.png
+Content key: auth-artvandelay-settings-advanced
+Headline: Start an account review with one export
+Subtext: Recipients and staff can download one ZIP with CSV exports and encrypted PGP messages, with the export encrypted to their PGP key.
+
+Image alt text
+Light-mode Hush Line social graphic headed "Start an account review with one export." It shows Settings > Advanced. The Download My Data section explains that the ZIP includes CSV exports and encrypted PGP messages; "Encrypt export with my PGP key" is selected above the Download My Data button. A separate Delete Account section appears below with a warning that deletion is permanent.
+
+Social post copy
+
+LinkedIn (636/3000)
+A scheduled account review is easier when recipients and staff start from the same export.
+
+In Hush Line, Settings > Advanced provides one ZIP with CSV exports and encrypted PGP messages. Select "Encrypt export with my PGP key" before choosing "Download My Data" when the review copy needs encryption.
+
+The export gives an authorized reviewer one defined set of files to work from. That can help a team check its records without gathering separate downloads for the same review.
+
+Before the next review, write down the questions it needs to answer and who is authorized to use the export. Then create one encrypted copy for that review.
+
+Mastodon (389/500)
+A scheduled account review is easier when staff work from the same export.
+
+In Hush Line Settings > Advanced, recipients and staff can choose "Encrypt export with my PGP key," then "Download My Data." The ZIP contains CSV exports and encrypted PGP messages.
+
+Before the review, agree on its questions and who is authorized to use the export. Then create one encrypted copy for that review.
+
+Bluesky (247/300)
+A Hush Line account review does not require gathering separate downloads. Settings > Advanced creates one ZIP with CSV exports and encrypted PGP messages. Before a scheduled review, choose "Encrypt export with my PGP key," then "Download My Data."

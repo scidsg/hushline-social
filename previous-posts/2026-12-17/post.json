@@ -1,0 +1,36 @@
+{
+  "content_key": "auth-artvandelay-settings-advanced",
+  "content_format": "feature_benefit",
+  "headline": "Start an account review with one export",
+  "image_alt_text": "Light-mode Hush Line social graphic headed \"Start an account review with one export.\" It shows Settings > Advanced. The Download My Data section explains that the ZIP includes CSV exports and encrypted PGP messages; \"Encrypt export with my PGP key\" is selected above the Download My Data button. A separate Delete Account section appears below with a warning that deletion is permanent.",
+  "planned_date": "2026-12-17",
+  "rationale": "The only candidate is a documented cooldown fallback. This feature-benefit post uses a fresh scheduled-review angle: recipients and staff can begin with one ZIP containing CSV exports and encrypted PGP messages, with the option to encrypt the export to their PGP key. It avoids the recent handoff, account deletion, and file-retention angles, and closes with a review-specific action.",
+  "screenshot_file": "artvandelay/auth-artvandelay-settings-advanced-desktop-light-fold.png",
+  "slot": "thursday",
+  "social": {
+    "bluesky": "A Hush Line account review does not require gathering separate downloads. Settings > Advanced creates one ZIP with CSV exports and encrypted PGP messages. Before a scheduled review, choose \"Encrypt export with my PGP key,\" then \"Download My Data.\"",
+    "linkedin": "A scheduled account review is easier when recipients and staff start from the same export.\n\nIn Hush Line, Settings > Advanced provides one ZIP with CSV exports and encrypted PGP messages. Select \"Encrypt export with my PGP key\" before choosing \"Download My Data\" when the review copy needs encryption.\n\nThe export gives an authorized reviewer one defined set of files to work from. That can help a team check its records without gathering separate downloads for the same review.\n\nBefore the next review, write down the questions it needs to answer and who is authorized to use the export. Then create one encrypted copy for that review.",
+    "mastodon": "A scheduled account review is easier when staff work from the same export.\n\nIn Hush Line Settings > Advanced, recipients and staff can choose \"Encrypt export with my PGP key,\" then \"Download My Data.\" The ZIP contains CSV exports and encrypted PGP messages.\n\nBefore the review, agree on its questions and who is authorized to use the export. Then create one encrypted copy for that review."
+  },
+  "source_pr_numbers": [],
+  "subtext": "Recipients and staff can download one ZIP with CSV exports and encrypted PGP messages, with the export encrypted to their PGP key.",
+  "audience_scope": "recipient-shared",
+  "concept_key": "settings-advanced",
+  "copy_brief": "Write for recipients and staff using Hush Line day to day, not for platform admins.",
+  "editorial_intent": {
+    "audience_scope": "recipient-shared",
+    "content_format": "feature_benefit",
+    "content_format_label": "Feature benefit",
+    "label": "Recipients and staff",
+    "reader_need": "Help a recipient or staff member improve a repeatable sensitive-intake workflow.",
+    "visual_role": "supporting_screenshot"
+  },
+  "matched_pull_requests": [],
+  "screen_key": "/settings/advanced",
+  "template_name": "hushline-daily-desktop-template.html",
+  "theme": "light",
+  "title": "Settings - Advanced (artvandelay)",
+  "topic_family": "settings-advanced",
+  "visual_selection_reason": "Selected screenshots only after choosing the Recipients and staff editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+  "viewport": "desktop"
+}
