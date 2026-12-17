@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-17",
+  "weekday": "thursday",
+  "publish_mode": "text",
+  "source": "Al Jazeera",
+  "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+  "article_url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
+  "article_description": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
+  "article_image_url": "",
+  "article_published_at": "2026-12-17T10:58:02.000Z",
+  "relevance_score": 8,
+  "article_angle": "accountability",
+  "content_key": "weekly-news-al-jazeera-police-search-spain-s-vox-party-offices-as-part-of-eu-probe-into-fraud",
+  "headline": "Whistleblower-related reporting from Al Jazeera",
+  "subtext": "Al Jazeera reports: Police search Spain’s Vox party offices as part of EU probe into fraud",
+  "social": {
+    "bluesky": "Police search Spain’s Vox party offices as part of EU probe into fraud.\n\nRead the article from Al Jazeera\nhttps://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Police search Spain’s Vox party offices as part of EU probe into fraud.\n\nThe far-right party is being investigated for alleged misappropriation of public funds and forgery.\n\nRead the article from Al Jazeera\nhttps://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss\n\nGive sources a safer way to make first contact. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Police search Spain’s Vox party offices as part of EU probe into fraud.\n\nAccountability reporting needs a safe enough way to make contact.\n\nRead the article from Al Jazeera\nhttps://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}

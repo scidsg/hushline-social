@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-17
+Publish mode: text
+Source: Al Jazeera
+Article URL: https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss
+Content key: weekly-news-al-jazeera-police-search-spain-s-vox-party-offices-as-part-of-eu-probe-into-fraud
+Headline: Whistleblower-related reporting from Al Jazeera
+Subtext: Al Jazeera reports: Police search Spain’s Vox party offices as part of EU probe into fraud
+
+Social post copy
+
+LinkedIn (433/3000)
+Police search Spain’s Vox party offices as part of EU probe into fraud.
+
+The far-right party is being investigated for alleged misappropriation of public funds and forgery.
+
+Read the article from Al Jazeera
+https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss
+
+Give sources a safer way to make first contact. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (351/500)
+Police search Spain’s Vox party offices as part of EU probe into fraud.
+
+Accountability reporting needs a safe enough way to make contact.
+
+Read the article from Al Jazeera
+https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (284/300)
+Police search Spain’s Vox party offices as part of EU probe into fraud.
+
+Read the article from Al Jazeera
+https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss
+
+Sign up for Hush Line at https://hushline.app.
