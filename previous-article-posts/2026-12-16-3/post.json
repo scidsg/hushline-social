@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-16",
+  "weekday": "wednesday",
+  "publish_mode": "text",
+  "source": "BBC News",
+  "title": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
+  "article_url": "https://www.bbc.co.uk/news/articles/cm782p85ew04o?at_medium=RSS&at_campaign=rss",
+  "article_description": "Ex-police officer and whistleblower Maggie Oliver says authorities have \"run a mile\" from the issue.",
+  "article_image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6abd/live/0edcc160-f97e-11f1-be5f-ddde268a644a.jpg",
+  "article_published_at": "2026-12-16T20:24:22.000Z",
+  "relevance_score": 14,
+  "article_angle": "accountability",
+  "content_key": "weekly-news-bbc-news-fear-of-race-riots-led-to-grooming-gang-failings-ex-detective-tells-inquiry",
+  "headline": "Whistleblower-related reporting from BBC News",
+  "subtext": "BBC News reports: 'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
+  "social": {
+    "bluesky": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/cm782p85ew04o?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry.\n\nEx-police officer and whistleblower Maggie Oliver says authorities have \"run a mile\" from the issue.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/cm782p85ew04o?at_medium=RSS&at_campaign=rss\n\nSet up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry.\n\nAccountability reporting needs a safe enough way to make contact.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/cm782p85ew04o?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
