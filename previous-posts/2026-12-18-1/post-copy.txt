@@ -1,0 +1,27 @@
+Slot: friday
+Planned date: 2026-12-18
+Template: hushline-daily-desktop-template.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/feature-screenshots/v0.7.38/guest/guest-profile-artvandelay-desktop-light-fold.png
+Content key: guest-profile-artvandelay
+Headline: Can I leave my email out?
+Subtext: Yes. On this tip form, Contact Method is optional. No account needed.
+
+Image alt text
+Can I leave my email out? A Hush Line tip form marks Contact Method as optional and Message as required. Below the message box are a math question and a Send Message button.
+
+Social post copy
+
+LinkedIn (364/3000)
+You want to tell a reporter where to look. You’d rather leave your email address out of it.
+
+Look for the word Optional beside Contact Method. On this Hush Line form, you can leave that field blank and send a tip without creating an account.
+
+Before you hit Send Message, read your tip once more. Does it include a name, job title or detail you meant to leave out?
+
+Mastodon (291/500)
+Can you send a tip without giving the reporter your email address?
+
+On this Hush Line form, Contact Method is marked Optional. You can leave it blank and send your message without creating an account. Before you send, check whether the message itself includes details you meant to leave out.
+
+Bluesky (207/300)
+Have a lead for a reporter but don’t want to share your email? On this Hush Line form, you can leave Contact Method blank. Write your tip, answer the math question and choose Send Message. No account needed.
