@@ -1,0 +1,27 @@
+Slot: friday
+Planned date: 2026-12-18
+Template: hushline-daily-desktop-template-2.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/hushline-screenshots/releases/latest/guest/guest-directory-verified-desktop-light-fold.png
+Content key: guest-directory-verified
+Headline: Pause for privacy before you search
+Subtext: The Directory shows a Tor Browser link above the search field, giving visitors a chance to consider greater anonymity before entering words.
+
+Image alt text
+Light-mode Hush Line social graphic titled “Pause for privacy before you search.” A desktop screenshot shows a purple “Use Tor Browser for greater anonymity” banner above the Directory and its search field, followed by tabs and a Verified account card. The graphic illustrates the principle that a privacy choice should appear before someone begins searching for a recipient.
+
+Social post copy
+
+LinkedIn (436/3000)
+Privacy decisions belong at the beginning of first contact.
+
+One practical whistleblowing principle is to support people before they disclose anything. On the Hush Line Directory, the “Use Tor Browser for greater anonymity” link appears above the recipient search. A visitor sees the option before typing a query.
+
+Decide whether Tor fits your situation before entering search terms. If it does, open the Directory in Tor Browser first.
+
+Mastodon (341/500)
+Privacy decisions are easier to make before any search terms are entered. Hush Line puts “Use Tor Browser for greater anonymity” above the Directory search field. This supports a plain whistleblowing principle: protection starts before the disclosure itself.
+
+Decide whether Tor fits your situation. If it does, switch before typing a query.
+
+Bluesky (237/300)
+Protection can start before a disclosure is written. Hush Line places “Use Tor Browser for greater anonymity” above the Directory search. Decide whether Tor fits your situation; if it does, open the Directory there before typing a query.

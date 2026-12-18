@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-18",
+  "post": {
+    "slot": "friday",
+    "planned_date": "2026-12-18",
+    "screenshot_file": "guest/guest-directory-verified-desktop-light-fold.png",
+    "content_key": "guest-directory-verified",
+    "content_format": "iso_37002_principle",
+    "headline": "Pause for privacy before you search",
+    "subtext": "The Directory shows a Tor Browser link above the search field, giving visitors a chance to consider greater anonymity before entering words.",
+    "image_alt_text": "Light-mode Hush Line social graphic titled “Pause for privacy before you search.” A desktop screenshot shows a purple “Use Tor Browser for greater anonymity” banner above the Directory and its search field, followed by tabs and a Verified account card. The graphic illustrates the principle that a privacy choice should appear before someone begins searching for a recipient.",
+    "social": {
+      "bluesky": "Protection can start before a disclosure is written. Hush Line places “Use Tor Browser for greater anonymity” above the Directory search. Decide whether Tor fits your situation; if it does, open the Directory there before typing a query.",
+      "linkedin": "Privacy decisions belong at the beginning of first contact.\n\nOne practical whistleblowing principle is to support people before they disclose anything. On the Hush Line Directory, the “Use Tor Browser for greater anonymity” link appears above the recipient search. A visitor sees the option before typing a query.\n\nDecide whether Tor fits your situation before entering search terms. If it does, open the Directory in Tor Browser first.",
+      "mastodon": "Privacy decisions are easier to make before any search terms are entered. Hush Line puts “Use Tor Browser for greater anonymity” above the Directory search field. This supports a plain whistleblowing principle: protection starts before the disclosure itself.\n\nDecide whether Tor fits your situation. If it does, switch before typing a query."
+    },
+    "rationale": "The required screenshot is a cooldown fallback, so this plan avoids the recent Directory themes of recipient fit, registration, response type, and the meaning of Verified. Instead, it uses the visible Tor Browser banner to explain an ISO 37002-aligned principle: offer a privacy choice before a visitor enters a search. The language repeats the interface’s limited “greater anonymity” claim without promising complete anonymity, and the CTA gives visitors a concrete decision to make before typing.",
+    "source_pr_numbers": [],
+    "audience_scope": "public",
+    "concept_key": "directory-verified",
+    "copy_brief": "Write for sources and public users evaluating or using Hush Line.",
+    "editorial_intent": {
+      "audience_scope": "public",
+      "content_format": "iso_37002_principle",
+      "content_format_label": "ISO 37002 principle",
+      "label": "Public sources and visitors",
+      "reader_need": "Help someone decide whether Hush Line is the right place to make safe first contact or find a trusted recipient.",
+      "visual_role": "supporting_screenshot"
+    },
+    "matched_pull_requests": [
+      {
+        "merged_at": "2026-10-10T20:51:13Z",
+        "number": 2472,
+        "title": "Confirm only verified digest-pinned production release runs"
+      }
+    ],
+    "screen_key": "directory-index",
+    "template_name": "hushline-daily-desktop-template-2.html",
+    "theme": "light",
+    "title": "Directory - Verified",
+    "topic_family": "directory",
+    "visual_selection_reason": "Selected screenshots only after choosing the Public sources and visitors editorial intent. Cooldown fallback was used because no fully fresh screenshot candidates remained.",
+    "viewport": "desktop"
+  },
+  "summary": "An ISO 37002 principle post about considering the Tor Browser option before entering a Directory search.",
+  "critic": {
+    "blocked": false,
+    "criteria": [
+      {
+        "id": "topic_freshness",
+        "label": "Topic freshness",
+        "max_score": 2,
+        "rationale": "Topic family directory appeared recently but not in the last two posts.",
+        "score": 1
+      },
+      {
+        "id": "hook_freshness",
+        "label": "Hook freshness",
+        "max_score": 2,
+        "rationale": "Opening hook is distinct from recent archive hooks.",
+        "score": 2
+      },
+      {
+        "id": "format_novelty",
+        "label": "Format novelty",
+        "max_score": 2,
+        "rationale": "Format iso_37002_principle is not overused in the recent archive.",
+        "score": 2
+      },
+      {
+        "id": "audience_specificity",
+        "label": "Audience specificity",
+        "max_score": 2,
+        "rationale": "Copy contains 2 signal(s) for public.",
+        "score": 2
+      },
+      {
+        "id": "concrete_reader_value",
+        "label": "Concrete reader value",
+        "max_score": 2,
+        "rationale": "Copy gives 2 concrete action/value signal(s).",
+        "score": 2
+      },
+      {
+        "id": "hushline_relevance",
+        "label": "Hush Line relevance",
+        "max_score": 2,
+        "rationale": "Copy is tied to Hush Line or a concrete Hush Line surface.",
+        "score": 2
+      },
+      {
+        "id": "cta_freshness",
+        "label": "CTA freshness",
+        "max_score": 2,
+        "rationale": "CTA pattern is fresh against the configured CTA cooldown.",
+        "score": 2
+      },
+      {
+        "id": "safety_compliance",
+        "label": "Safety and compliance",
+        "max_score": 2,
+        "rationale": "Copy avoids unsupported safety, anonymity, and recency claims.",
+        "score": 2
+      }
+    ],
+    "failed_criteria": [],
+    "max_score": 16,
+    "passed": true,
+    "rationale": "Topic freshness: Topic family directory appeared recently but not in the last two posts. Hook freshness: Opening hook is distinct from recent archive hooks. Format novelty: Format iso_37002_principle is not overused in the recent archive. Audience specificity: Copy contains 2 signal(s) for public. Concrete reader value: Copy gives 2 concrete action/value signal(s). Hush Line relevance: Copy is tied to Hush Line or a concrete Hush Line surface. CTA freshness: CTA pattern is fresh against the configured CTA cooldown. Safety and compliance: Copy avoids unsupported safety, anonymity, and recency claims.",
+    "score": 15,
+    "threshold": 12
+  }
+}
