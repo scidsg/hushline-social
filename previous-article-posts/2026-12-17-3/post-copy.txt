@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-17
+Publish mode: text
+Source: The Guardian
+Article URL: https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees
+Content key: weekly-news-the-guardian-louisiana-immigrant-detention-center-failed-to-provide-prenatal-care-fe
+Headline: Whistleblower-related reporting from The Guardian
+Subtext: The Guardian reports: Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds
+
+Social post copy
+
+LinkedIn (538/3000)
+Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds.
+
+After surprise inspection, inspector general found pregnant detainees were not taken to OB-GYN for over two months A southern Louisiana detention facility failed to provide urgent and essential prenatal care to...
+
+Read the article from The Guardian
+https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees
+
+Give sources a safer way to make first contact. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (349/500)
+Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds.
+
+Oversight depends on people being able to bring evidence forward safely.
+
+Read the article from The Guardian
+https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (275/300)
+Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds.
+
+Read the article from The Guardian
+https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees
+
+Sign up for Hush Line at https://hushline.app.
