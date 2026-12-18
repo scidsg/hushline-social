@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-18",
+  "weekday": "friday",
+  "publish_mode": "text",
+  "source": "ABC News",
+  "title": "House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'",
+  "article_url": "https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242",
+  "article_description": "The committee says its investigation \"revealed significant misconduct\" by Mills.",
+  "article_image_url": "https://s.abcnews.com/images/Politics/cory-mills-2-gty-gmh-261218_1797624612930_hpMain_4x3t_384.jpg",
+  "article_published_at": "2026-12-18T22:25:19.000Z",
+  "relevance_score": 8,
+  "article_angle": "enforcement",
+  "content_key": "weekly-news-abc-news-house-ethics-refers-mills-to-doj-for-investigation-of-potential-criminal-ac",
+  "headline": "Whistleblower-related reporting from ABC News",
+  "subtext": "ABC News reports: House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'",
+  "social": {
+    "bluesky": "House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'.\n\nRead the article from ABC News\nhttps://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'.\n\nThe committee says its investigation \"revealed significant misconduct\" by Mills.\n\nRead the article from ABC News\nhttps://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242\n\nMake your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'.\n\nOversight depends on people being able to bring evidence forward safely.\n\nRead the article from ABC News\nhttps://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}

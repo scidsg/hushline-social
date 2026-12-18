@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-18
+Publish mode: text
+Source: ABC News
+Article URL: https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242
+Content key: weekly-news-abc-news-house-ethics-refers-mills-to-doj-for-investigation-of-potential-criminal-ac
+Headline: Whistleblower-related reporting from ABC News
+Subtext: ABC News reports: House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'
+
+Social post copy
+
+LinkedIn (394/3000)
+House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'.
+
+The committee says its investigation "revealed significant misconduct" by Mills.
+
+Read the article from ABC News
+https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242
+
+Make your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (329/500)
+House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'.
+
+Oversight depends on people being able to bring evidence forward safely.
+
+Read the article from ABC News
+https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (255/300)
+House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'.
+
+Read the article from ABC News
+https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242
+
+Sign up for Hush Line at https://hushline.app.
