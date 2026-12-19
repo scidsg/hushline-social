@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-18",
+  "weekday": "friday",
+  "publish_mode": "text",
+  "source": "NBC News",
+  "title": "House Ethics Committee refers Cory Mills for criminal probe over receipt of $450K in cash",
+  "article_url": "https://www.nbcnews.com/politics/congress/house-ethics-committee-doj-cory-mills-cash-misconduct-allegations-rcna615341",
+  "article_description": "The committee’s investigation of Mills found “significant misconduct” by the outgoing lawmaker “in his campaign, his congressional career, and his personal life.”",
+  "article_image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-07/260721-Cory-Mills-ew-823p-b8676a.jpg",
+  "article_published_at": "2026-12-18T16:23:01.000Z",
+  "relevance_score": 8,
+  "article_angle": "enforcement",
+  "content_key": "weekly-news-nbc-news-house-ethics-committee-refers-cory-mills-for-criminal-probe-over-receipt-of",
+  "headline": "Whistleblower-related reporting from NBC News",
+  "subtext": "NBC News reports: House Ethics Committee refers Cory Mills for criminal probe over receipt of $450K in cash",
+  "social": {
+    "bluesky": "House Ethics Committee refers Cory Mills for criminal probe over receipt of $450K in cash.\n\nRead the article from NBC News\nhttps://www.nbcnews.com/politics/congress/house-ethics-committee-doj-cory-mills-cash-misconduct-allegations-rcna615341\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "House Ethics Committee refers Cory Mills for criminal probe over receipt of $450K in cash.\n\nThe committee’s investigation of Mills found “significant misconduct” by the outgoing lawmaker “in his campaign, his congressional career, and his personal life.”.\n\nRead the article from NBC News\nhttps://www.nbcnews.com/politics/congress/house-ethics-committee-doj-cory-mills-cash-misconduct-allegations-rcna615341\n\nMake your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "House Ethics Committee refers Cory Mills for criminal probe over receipt of $450K in cash.\n\nOversight depends on people being able to bring evidence forward safely.\n\nRead the article from NBC News\nhttps://www.nbcnews.com/politics/congress/house-ethics-committee-doj-cory-mills-cash-misconduct-allegations-rcna615341\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
