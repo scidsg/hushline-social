@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-19
+Publish mode: text
+Source: CBS News
+Article URL: https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/
+Content key: weekly-news-cbs-news-plane-reported-missing-in-nh-found-in-canada-pilot-may-be-in-russia
+Headline: Whistleblower-related reporting from CBS News
+Subtext: CBS News reports: Plane reported missing in NH found in Canada, pilot may be in Russia
+
+Social post copy
+
+LinkedIn (502/3000)
+Plane reported missing in NH found in Canada, pilot may be in Russia.
+
+What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/
+
+Give people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (301/500)
+Plane reported missing in NH found in Canada, pilot may be in Russia.
+
+Oversight depends on people being able to bring evidence forward safely.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (227/300)
+Plane reported missing in NH found in Canada, pilot may be in Russia.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/
+
+Sign up for Hush Line at https://hushline.app.

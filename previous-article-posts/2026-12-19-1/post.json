@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-19",
+  "weekday": "saturday",
+  "publish_mode": "text",
+  "source": "CBS News",
+  "title": "Plane reported missing in NH found in Canada, pilot may be in Russia",
+  "article_url": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/",
+  "article_description": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
+  "article_image_url": "",
+  "article_published_at": "2026-12-19T23:37:32.000Z",
+  "relevance_score": 8,
+  "article_angle": "enforcement",
+  "content_key": "weekly-news-cbs-news-plane-reported-missing-in-nh-found-in-canada-pilot-may-be-in-russia",
+  "headline": "Whistleblower-related reporting from CBS News",
+  "subtext": "CBS News reports: Plane reported missing in NH found in Canada, pilot may be in Russia",
+  "social": {
+    "bluesky": "Plane reported missing in NH found in Canada, pilot may be in Russia.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Plane reported missing in NH found in Canada, pilot may be in Russia.\n\nWhat began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/\n\nGive people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Plane reported missing in NH found in Canada, pilot may be in Russia.\n\nOversight depends on people being able to bring evidence forward safely.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
