@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-20",
+  "weekday": "sunday",
+  "publish_mode": "text",
+  "source": "BBC News",
+  "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+  "article_url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
+  "article_description": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
+  "article_image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg",
+  "article_published_at": "2026-12-16T11:21:38.000Z",
+  "relevance_score": 8,
+  "article_angle": "source-protection",
+  "content_key": "weekly-news-bbc-news-leak-of-ambassador-s-trump-memo-could-lead-to-criminal-sanctions-says-burnh",
+  "headline": "Whistleblower-related reporting from BBC News",
+  "subtext": "BBC News reports: Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+  "social": {
+    "bluesky": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham.\n\nThe leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss\n\nSet up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham.\n\nSource protection starts before publication.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
