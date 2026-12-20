@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-20
+Publish mode: text
+Source: The New York Times
+Article URL: https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html
+Content key: weekly-news-the-new-york-times-supreme-court-memo-on-dobbs-leak-inquiry-shows-battle-with-justic
+Headline: Whistleblower-related reporting from The New York Times
+Subtext: The New York Times reports: Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.
+
+Social post copy
+
+LinkedIn (406/3000)
+Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.
+
+Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.
+
+Read the article from The New York Times
+https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html
+
+Set up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (294/500)
+Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.
+
+Source protection starts before publication.
+
+Read the article from The New York Times
+https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (248/300)
+Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.
+
+Read the article from The New York Times
+https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html
+
+Sign up for Hush Line at https://hushline.app.
