@@ -1,0 +1,32 @@
+{
+  "slot": "sunday",
+  "planned_date": "2026-12-20",
+  "screenshot_file": "artvandelay/auth-artvandelay-settings-aliases-desktop-light-fold.png",
+  "content_key": "auth-artvandelay-settings-aliases",
+  "content_format": "recipient_playbook",
+  "headline": "Super Users: add an alias for each desk",
+  "subtext": "Use Add Alias for separate housing and schools tip-line addresses under one login.",
+  "image_alt_text": "Light-mode social graphic for a Super User alias workflow. The Hush Line Settings screen has Aliases selected. The main panel shows an Alias Username field, an Add Alias button, and Current Aliases with one demo entry labeled Art Vandelay (Alias). Text explains using alias addresses for housing and schools under one login.",
+  "social": {
+    "bluesky": "Your newsroom adds a schools desk while its housing tip line stays active. A Super User can use Add Alias for a separate tip-line address under the same login. An alias does not create a separate inbox or access permissions. Review each alias purpose before sharing it.",
+    "linkedin": "Your newsroom adds a schools desk while the housing tip line is already in use.\n\nFor a Super User managing both under one Hush Line login:\n\n1. Open Settings > Aliases.\n2. Enter an Alias Username for the housing or schools desk.\n3. Select Add Alias.\n4. Share each alias address for its stated purpose.\n5. Keep the distinction in your intake notes. An alias does not create a separate inbox or access permissions.\n\nBefore sharing your next tip address, list the purposes readers need to distinguish and add only the aliases your newsroom will maintain.",
+    "mastodon": "Your newsroom adds a schools desk while its housing tip line remains active.\n\nA Super User can open Settings > Aliases, enter an Alias Username, and select Add Alias. Share one alias address for housing and another for schools, then note which purpose each serves. An alias does not create a separate inbox or access permissions.\n\nBefore sharing the next address, list the purposes readers need to distinguish and add only the aliases your newsroom will maintain."
+  },
+  "rationale": "This uses the only assigned screenshot and turns its Add Alias control into a concrete Super User playbook for a newsroom with housing and schools coverage. The opening, action sequence, and closing differ from recent posts, while the limitation about inboxes and permissions prevents the alias feature from being overstated.",
+  "source_pr_numbers": [],
+  "audience_scope": "recipient-shared",
+  "concept_key": "settings-aliases",
+  "copy_brief": "Super User — I want separate tip lines for different purposes under one login. — A newsroom covers housing and schools. Give each desk a separate address using Add Alias. Avoid promising separate inboxes or access permissions.",
+  "editorial_intent": {
+    "audience_scope": "recipient-shared",
+    "need": "I want separate tip lines for different purposes under one login."
+  },
+  "matched_pull_requests": [],
+  "screen_key": "settings-aliases",
+  "template_name": "hushline-daily-desktop-template-2.html",
+  "theme": "light",
+  "title": "Aliases",
+  "topic_family": "settings-aliases",
+  "visual_selection_reason": "Least recently used eligible screen in the Desktop use cases.",
+  "viewport": "desktop"
+}

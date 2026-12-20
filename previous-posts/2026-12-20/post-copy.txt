@@ -1,0 +1,35 @@
+Slot: sunday
+Planned date: 2026-12-20
+Template: hushline-daily-desktop-template-2.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/feature-screenshots/v0.7.38/artvandelay/auth-artvandelay-settings-aliases-desktop-light-fold.png
+Content key: auth-artvandelay-settings-aliases
+Headline: Super Users: add an alias for each desk
+Subtext: Use Add Alias for separate housing and schools tip-line addresses under one login.
+
+Image alt text
+Light-mode social graphic for a Super User alias workflow. The Hush Line Settings screen has Aliases selected. The main panel shows an Alias Username field, an Add Alias button, and Current Aliases with one demo entry labeled Art Vandelay (Alias). Text explains using alias addresses for housing and schools under one login.
+
+Social post copy
+
+LinkedIn (550/3000)
+Your newsroom adds a schools desk while the housing tip line is already in use.
+
+For a Super User managing both under one Hush Line login:
+
+1. Open Settings > Aliases.
+2. Enter an Alias Username for the housing or schools desk.
+3. Select Add Alias.
+4. Share each alias address for its stated purpose.
+5. Keep the distinction in your intake notes. An alias does not create a separate inbox or access permissions.
+
+Before sharing your next tip address, list the purposes readers need to distinguish and add only the aliases your newsroom will maintain.
+
+Mastodon (463/500)
+Your newsroom adds a schools desk while its housing tip line remains active.
+
+A Super User can open Settings > Aliases, enter an Alias Username, and select Add Alias. Share one alias address for housing and another for schools, then note which purpose each serves. An alias does not create a separate inbox or access permissions.
+
+Before sharing the next address, list the purposes readers need to distinguish and add only the aliases your newsroom will maintain.
+
+Bluesky (269/300)
+Your newsroom adds a schools desk while its housing tip line stays active. A Super User can use Add Alias for a separate tip-line address under the same login. An alias does not create a separate inbox or access permissions. Review each alias purpose before sharing it.
