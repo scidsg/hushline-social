@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-20
+Publish mode: text
+Source: The Guardian
+Article URL: https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury
+Content key: weekly-news-the-guardian-federal-grand-jury-declined-to-indict-james-comey-over-alleged-leak
+Headline: Whistleblower-related reporting from The Guardian
+Subtext: The Guardian reports: Federal grand jury declined to indict James Comey over alleged leak
+
+Social post copy
+
+LinkedIn (493/3000)
+Federal grand jury declined to indict James Comey over alleged leak.
+
+Decision came days before federal judge dismissed charge ex-FBI director authorized disclosure of classified material A federal grand jury declined to return an indictment last week against former FBI director James...
+
+Read the article from The Guardian
+https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury
+
+Set up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (277/500)
+Federal grand jury declined to indict James Comey over alleged leak.
+
+Source protection starts before publication.
+
+Read the article from The Guardian
+https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (231/300)
+Federal grand jury declined to indict James Comey over alleged leak.
+
+Read the article from The Guardian
+https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury
+
+Sign up for Hush Line at https://hushline.app.
