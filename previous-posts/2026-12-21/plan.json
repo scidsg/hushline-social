@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-21",
+  "post": {
+    "slot": "monday",
+    "planned_date": "2026-12-21",
+    "screenshot_file": "guest/guest-directory-attorneys-desktop-light-fold.png",
+    "content_key": "guest-directory-attorneys",
+    "content_format": "source_safety_checklist",
+    "headline": "Find a lawyer before you disclose",
+    "subtext": "Open Attorneys, show the filters, and choose a country before reading each listing.",
+    "image_alt_text": "Graphic headed ‘Find a lawyer before you disclose’ above a Hush Line Directory screenshot. The Attorneys tab is selected, with Search attorneys, Hide Filters, Country, and State / Province / Region controls visible. The checklist asks visitors to filter by country and read a listing before first contact.",
+    "social": {
+      "bluesky": "Not ready to disclose anything, but want to find a lawyer first?\n\nOpen Hush Line’s Attorneys directory, select Show Filters, choose a country, and read each listing. A directory listing does not establish a lawyer-client relationship. Check the linked information before first contact.",
+      "linkedin": "You have a question about what you can share, but you are not ready to disclose anything.\n\nUse the public Hush Line Attorneys directory to look for a lawyer before first contact:\n\n1. Open Attorneys.\n2. Select Show Filters, then choose your Country. Use State / Province / Region if you need to narrow the list further.\n3. Read each listing. Follow View Listing to check the lawyer’s own information and decide whether the location and work described fit your question.\n4. Keep in mind that appearing in the directory does not establish a lawyer-client relationship.\n\nSet the country first. Compare the linked information before deciding whether to contact anyone.",
+      "mastodon": "You have a question about what you can share, but you are not ready to disclose anything.\n\nIn Hush Line’s public Attorneys directory:\n1. Select Show Filters.\n2. Choose a country.\n3. Read each lawyer listing and follow its link to check the lawyer’s own information.\n\nA directory listing does not establish a lawyer-client relationship. Set the country first, then compare the linked information before deciding whether to contact anyone."
+    },
+    "rationale": "This public-facing checklist answers the assigned pre-disclosure need with the exact Attorneys, Show Filters, Country, State / Province / Region, and View Listing controls shown or supported by the screenshot. It is distinct from recent broad Directory posts because it focuses on locating a lawyer by country and states the lawyer-client-relationship limitation without treating demo listings or counts as real.",
+    "source_pr_numbers": [],
+    "audience_scope": "public",
+    "concept_key": "guest-directory-attorneys",
+    "copy_brief": "Visitor — I want to find a lawyer in my country before deciding whether to disclose anything. — I have a question about what I can share. Where can I look for a lawyer first? Open Attorneys, select Show Filters and choose a country. A listing alone doesn't establish a lawyer-client relationship.",
+    "editorial_intent": {
+      "audience_scope": "public",
+      "need": "I want to find a lawyer in my country before deciding whether to disclose anything."
+    },
+    "matched_pull_requests": [],
+    "screen_key": "guest-directory-attorneys",
+    "template_name": "hushline-daily-desktop-template.html",
+    "theme": "light",
+    "title": "Directory • Attorneys",
+    "topic_family": "directory",
+    "visual_selection_reason": "Least recently used eligible screen in the Desktop use cases.",
+    "viewport": "desktop"
+  },
+  "summary": "Plans one public source checklist for finding and evaluating lawyer listings by country before first contact.",
+  "critic": {
+    "blocked": false,
+    "criteria": [
+      {
+        "id": "topic_freshness",
+        "label": "Topic freshness",
+        "max_score": 2,
+        "rationale": "Topic family directory appeared recently but not in the last two posts.",
+        "score": 1
+      },
+      {
+        "id": "hook_freshness",
+        "label": "Hook freshness",
+        "max_score": 2,
+        "rationale": "Opening hook is distinct from recent archive hooks.",
+        "score": 2
+      },
+      {
+        "id": "format_novelty",
+        "label": "Format novelty",
+        "max_score": 2,
+        "rationale": "Format source_safety_checklist is not overused in the recent archive.",
+        "score": 2
+      },
+      {
+        "id": "audience_specificity",
+        "label": "Audience specificity",
+        "max_score": 2,
+        "rationale": "Copy contains 3 signal(s) for public.",
+        "score": 2
+      },
+      {
+        "id": "concrete_reader_value",
+        "label": "Concrete reader value",
+        "max_score": 2,
+        "rationale": "Copy gives 6 concrete action/value signal(s).",
+        "score": 2
+      },
+      {
+        "id": "hushline_relevance",
+        "label": "Hush Line relevance",
+        "max_score": 2,
+        "rationale": "Copy is tied to Hush Line or a concrete Hush Line surface.",
+        "score": 2
+      },
+      {
+        "id": "cta_freshness",
+        "label": "CTA freshness",
+        "max_score": 2,
+        "rationale": "CTA pattern is fresh against the configured CTA cooldown.",
+        "score": 2
+      },
+      {
+        "id": "safety_compliance",
+        "label": "Safety and compliance",
+        "max_score": 2,
+        "rationale": "Copy avoids unsupported safety, anonymity, and recency claims.",
+        "score": 2
+      }
+    ],
+    "failed_criteria": [],
+    "max_score": 16,
+    "passed": true,
+    "rationale": "Topic freshness: Topic family directory appeared recently but not in the last two posts. Hook freshness: Opening hook is distinct from recent archive hooks. Format novelty: Format source_safety_checklist is not overused in the recent archive. Audience specificity: Copy contains 3 signal(s) for public. Concrete reader value: Copy gives 6 concrete action/value signal(s). Hush Line relevance: Copy is tied to Hush Line or a concrete Hush Line surface. CTA freshness: CTA pattern is fresh against the configured CTA cooldown. Safety and compliance: Copy avoids unsupported safety, anonymity, and recency claims.",
+    "score": 15,
+    "threshold": 12
+  }
+}

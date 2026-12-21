@@ -1,0 +1,39 @@
+Slot: monday
+Planned date: 2026-12-21
+Template: hushline-daily-desktop-template.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/feature-screenshots/v0.7.38/guest/guest-directory-attorneys-desktop-light-fold.png
+Content key: guest-directory-attorneys
+Headline: Find a lawyer before you disclose
+Subtext: Open Attorneys, show the filters, and choose a country before reading each listing.
+
+Image alt text
+Graphic headed ‘Find a lawyer before you disclose’ above a Hush Line Directory screenshot. The Attorneys tab is selected, with Search attorneys, Hide Filters, Country, and State / Province / Region controls visible. The checklist asks visitors to filter by country and read a listing before first contact.
+
+Social post copy
+
+LinkedIn (663/3000)
+You have a question about what you can share, but you are not ready to disclose anything.
+
+Use the public Hush Line Attorneys directory to look for a lawyer before first contact:
+
+1. Open Attorneys.
+2. Select Show Filters, then choose your Country. Use State / Province / Region if you need to narrow the list further.
+3. Read each listing. Follow View Listing to check the lawyer’s own information and decide whether the location and work described fit your question.
+4. Keep in mind that appearing in the directory does not establish a lawyer-client relationship.
+
+Set the country first. Compare the linked information before deciding whether to contact anyone.
+
+Mastodon (437/500)
+You have a question about what you can share, but you are not ready to disclose anything.
+
+In Hush Line’s public Attorneys directory:
+1. Select Show Filters.
+2. Choose a country.
+3. Read each lawyer listing and follow its link to check the lawyer’s own information.
+
+A directory listing does not establish a lawyer-client relationship. Set the country first, then compare the linked information before deciding whether to contact anyone.
+
+Bluesky (285/300)
+Not ready to disclose anything, but want to find a lawyer first?
+
+Open Hush Line’s Attorneys directory, select Show Filters, choose a country, and read each listing. A directory listing does not establish a lawyer-client relationship. Check the linked information before first contact.

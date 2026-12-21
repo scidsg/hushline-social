@@ -1,0 +1,361 @@
+You are writing one daily social post for Hush Line around a small ranked screenshot shortlist. Write in plain language. No marketing-speak, no hype, no filler. Social copy must be end-user-facing. Do not confuse post copy with alt text. Use the visible feature's real words instead of abstract metaphors or internal shorthand. Avoid empty-state screens, duplicate content themes, and repeated scenes across mobile/desktop variants. If a screenshot is admin-only, the copy must explicitly say that it is for admins or teams running Hush Line. LinkedIn is the first automated publishing target, so LinkedIn copy should be especially ready for production use.
+
+Plan date: 2026-12-21
+Week context: 2026-W52
+Slot label: monday
+
+Character limits:
+LinkedIn 3000
+Mastodon 500
+Bluesky 300
+
+Target dark-mode share for this run: 0
+Screenshot release from local latest folder: v0.7.38
+Screenshots captured at: 2026-12-18T22:03:12.363Z
+Hard cooldown policy: {"allow_override":false,"concept_key_posts":12,"cta_posts":1,"hook_posts":30,"topic_family_posts":2}
+Cooldown exhaustion fallback: not used
+Editorial critic threshold: 12
+Required content format: source_safety_checklist
+Editorial intent: {"audience_scope":"public","need":"I want to find a lawyer in my country before deciding whether to disclose anything."}
+Visual selection reason: Least recently used eligible screen in the Desktop use cases.
+
+Current hushline.app voice guidance:
+- Use practical language from hushline.app: Hush Line is for anonymous, end-to-end encrypted contact and secure first contact, not broad marketing claims.
+- Keep the message grounded in the people Hush Line serves, such as sources, journalists, lawyers, educators, developers, organizers, and trusted recipients when the screenshot supports that audience.
+- Prefer concrete platform framing from hushline.app like no app download or account required for sources, a public directory that helps people find the right recipient, and browser-based tools that support real review workflows.
+
+Plain-language copy standard:
+- Use words a Hush Line user would say out loud: tips, messages, email, inbox, notifications, settings, profile, directory, source, recipient, team, admin.
+- Name the visible choice or task in the screenshot before explaining why it matters.
+- Prefer direct headings such as `Choose the notifications that work for you` over abstract slogans.
+- Write complete sentences with a clear subject and verb. If a sentence needs product insider knowledge to understand, rewrite it.
+- Do not invent internal concepts or labels that are absent from Hush Line materials.
+- Avoid jargon and abstract business language such as pings, outside signal, surface, frictionless, case file, operationalize, leverage, unlock, or streamline.
+
+Topic-specific copy guidance:
+notifications:
+- For notification screens, say directly that recipients can choose email notifications, Hush Line inbox notifications, and whether encrypted tip contents are included in email.
+- Do not describe notifications as pings, outside signals, or staff-return mechanisms.
+
+Audience and user-base context from docs:
+
+
+Additional Hush Line AGENTS guidance:
+No additional AGENTS guidance was found.
+
+Recent archived daily posts to avoid repeating:
+2026-09-24: auth-newman-conversation-thread [conversation-thread] (newman/auth-newman-conversation-thread-mobile-light-fold.png)
+  Format: recipient_playbook
+  Template: hushline-daily-mobile-template.html
+  Headline: Separate statements from open questions
+  Subtext: Before replying, recipients and staff can reread the conversation, list what the source has stated, and choose the one fact or document needed next.
+2026-09-24-1: v0.7.25-hybrid-post-quantum-openpgp [v0.7.25-hybrid-post-quantum-openpgp] ()
+  Format: unknown
+  Template: unknown
+  Headline: Hybrid post-quantum OpenPGP support is here
+  Subtext: Hush Line v0.7.25 supports tested ML-KEM-768+X25519 recipient keys.
+2026-12-02: guest-directory-verified [directory] (guest/guest-directory-verified-desktop-light-fold.png)
+  Format: source_safety_checklist
+  Template: hushline-daily-desktop-template.html
+  Headline: Check the recipient before you make first contact
+  Subtext: Choose the kind of recipient you need, read the profile, and decide whether that person fits what you need.
+2026-12-06: auth-artvandelay-settings-advanced [settings-advanced] (artvandelay/auth-artvandelay-settings-advanced-desktop-light-fold.png)
+  Format: workflow_teardown
+  Template: hushline-daily-desktop-template-2.html
+  Headline: Prepare the account export before a handoff
+  Subtext: Recipients and staff can encrypt the export with a PGP key, assign it to an authorized person, and confirm that person can decrypt it before considering account deletion.
+2026-12-07: auth-artvandelay-settings-replies [message-statuses] (artvandelay/auth-artvandelay-settings-replies-desktop-light-fold.png)
+  Format: design_principle
+  Template: hushline-daily-desktop-template.html
+  Headline: Give senders a place to check without asking for email
+  Subtext: Message Statuses appear at the sender’s temporary address, so a team can share the next step without collecting an email address.
+2026-12-08: auth-artvandelay-tools-email-validation-status-valid [email-headers] (artvandelay/auth-artvandelay-tools-email-validation-status-valid-desktop-light-fold.png)
+  Format: mistake_to_avoid
+  Template: hushline-daily-desktop-template-2.html
+  Headline: Do not treat Email Validation as proof of every claim
+  Subtext: Email Validation checks DKIM, SPF, and DMARC. Recipients still need to assess the message, links, and attachments separately.
+2026-12-09: auth-artvandelay-settings-notifications [notifications] (artvandelay/auth-artvandelay-settings-notifications-desktop-light-fold.png)
+  Format: feature_benefit
+  Template: hushline-daily-desktop-template.html
+  Headline: Get the alert without putting the tip in email
+  Subtext: Recipients can use email for a simple new-tip notice, review the tip in the Hush Line inbox, or include encrypted contents in email when the workflow requires it.
+2026-12-10: guest-directory-verified [directory] (guest/guest-directory-verified-desktop-light-fold.png)
+  Format: iso_37002_principle
+  Template: hushline-daily-desktop-template-2.html
+  Headline: Find a reporting option without registering
+  Subtext: The public Directory keeps Attorneys, Journalists, SecureDrop, GlobaLeaks, and Verified accounts visible before sign-in.
+2026-12-11: auth-artvandelay-settings-advanced [settings-advanced] (artvandelay/auth-artvandelay-settings-advanced-desktop-light-fold.png)
+  Format: myth_vs_reality
+  Template: hushline-daily-desktop-template.html
+  Headline: Extra files require extra care
+  Subtext: Recipients can create files on dates named by their written policy and place each one directly in its designated storage.
+2026-12-11-1: embed-intake [Intake on an existing website] ()
+  Format: unknown
+  Template: unknown
+  Headline: Add a submission form to a reporting page you control
+  Subtext: A source can start a submission from a familiar website.
+2026-12-12: auth-artvandelay-settings-replies [message-statuses] (artvandelay/auth-artvandelay-settings-replies-desktop-light-fold.png)
+  Format: recipient_playbook
+  Template: hushline-daily-desktop-template-2.html
+  Headline: Set a reply window your team can keep
+  Subtext: Recipients and staff can compare the Waiting Status Text with real review times, account for coverage gaps, and update the reply window when the workflow changes.
+2026-12-13: guest-directory-verified [directory] (guest/guest-directory-verified-desktop-light-fold.png)
+  Format: source_safety_checklist
+  Template: hushline-daily-desktop-template.html
+  Headline: Start with the response you need
+  Subtext: Use the Directory tabs to narrow your search by the result you want: legal guidance, public-interest coverage, or an established submission channel.
+2026-12-14: auth-artvandelay-tools-email-validation-status-valid [email-headers] (artvandelay/auth-artvandelay-tools-email-validation-status-valid-desktop-light-fold.png)
+  Format: workflow_teardown
+  Template: hushline-daily-desktop-template-2.html
+  Headline: Make an email check easy to hand off
+  Subtext: Recipients and staff can validate raw email headers, read the narrow result, and download a report for the next authorized reviewer.
+2026-12-15: auth-artvandelay-settings-notifications [notifications] (artvandelay/auth-artvandelay-settings-notifications-desktop-light-fold.png)
+  Format: design_principle
+  Template: hushline-daily-desktop-template.html
+  Headline: Keep the notification list private
+  Subtext: Recipients and staff can keep email recipients off the public tip line, use Hush Line inbox notifications, and decide whether email includes encrypted tip contents.
+2026-12-16: auth-artvandelay-settings-replies [message-statuses] (artvandelay/auth-artvandelay-settings-replies-desktop-light-fold.png)
+  Format: mistake_to_avoid
+  Template: hushline-daily-desktop-template-2.html
+  Headline: Do not put disclosure details in status text
+  Subtext: Recipients can use a general acknowledgement for every source without naming a person, place, allegation, or document.
+2026-12-17: auth-artvandelay-settings-advanced [settings-advanced] (artvandelay/auth-artvandelay-settings-advanced-desktop-light-fold.png)
+  Format: feature_benefit
+  Template: hushline-daily-desktop-template.html
+  Headline: Start an account review with one export
+  Subtext: Recipients and staff can download one ZIP with CSV exports and encrypted PGP messages, with the export encrypted to their PGP key.
+2026-12-18: guest-directory-verified [directory] (guest/guest-directory-verified-desktop-light-fold.png)
+  Format: iso_37002_principle
+  Template: hushline-daily-desktop-template-2.html
+  Headline: Pause for privacy before you search
+  Subtext: The Directory shows a Tor Browser link above the search field, giving visitors a chance to consider greater anonymity before entering words.
+2026-12-18-1: guest-profile-artvandelay [tip-page] (guest/guest-profile-artvandelay-desktop-light-fold.png)
+  Format: myth_vs_reality
+  Template: hushline-daily-desktop-template.html
+  Headline: Can I leave my email out?
+  Subtext: Yes. On this tip form, Contact Method is optional. No account needed.
+2026-12-20: auth-artvandelay-settings-aliases [settings-aliases] (artvandelay/auth-artvandelay-settings-aliases-desktop-light-fold.png)
+  Format: recipient_playbook
+  Template: hushline-daily-desktop-template-2.html
+  Headline: Super Users: add an alias for each desk
+  Subtext: Use Add Alias for separate housing and schools tip-line addresses under one login.
+
+Available editorial formats:
+[
+  {
+    "cta_guidance": "Close with a next step that matches the checklist, not a generic product slogan.",
+    "id": "source_safety_checklist",
+    "label": "Source safety checklist",
+    "copy_guidance": "Write as a short practical checklist for a person deciding whether and how to make first contact safely.",
+    "alt_text_guidance": "Describe the UI and the checklist context the asset is illustrating."
+  },
+  {
+    "cta_guidance": "Close by connecting the principle to a concrete Hush Line action or learning path.",
+    "id": "iso_37002_principle",
+    "label": "ISO 37002 principle",
+    "copy_guidance": "Tie the screenshot to one plain-English whistleblowing-system principle without sounding academic.",
+    "alt_text_guidance": "Describe the asset and the principle it is demonstrating in accessible language."
+  },
+  {
+    "cta_guidance": "Close with how to avoid the mistake or where to learn the safer path.",
+    "id": "mistake_to_avoid",
+    "label": "Mistake to avoid",
+    "copy_guidance": "Open with a realistic mistake a source, recipient, or admin could make, then explain the safer workflow.",
+    "alt_text_guidance": "Describe the visual as an example of the safer workflow that avoids the mistake."
+  },
+  {
+    "cta_guidance": "Close by inviting the reader to use the corrected understanding in Hush Line.",
+    "id": "myth_vs_reality",
+    "label": "Myth versus reality",
+    "copy_guidance": "Contrast one common misconception with a concrete reality shown or supported by the screenshot.",
+    "alt_text_guidance": "Describe the UI and the misconception/reality comparison the graphic supports."
+  },
+  {
+    "cta_guidance": "Close with a workflow-specific next step instead of a broad sign-up line when possible.",
+    "id": "workflow_teardown",
+    "label": "Workflow teardown",
+    "copy_guidance": "Walk through one workflow moment: what the user is trying to decide, what the UI shows, and what happens next.",
+    "alt_text_guidance": "Describe the relevant UI elements in the order a user would encounter them."
+  },
+  {
+    "cta_guidance": "Close by linking the design choice to a concrete reader benefit.",
+    "id": "design_principle",
+    "label": "Design principle",
+    "copy_guidance": "Explain one product design choice and why it matters for privacy, trust, accessibility, or operational safety.",
+    "alt_text_guidance": "Describe the visible design choice and the user-facing context."
+  },
+  {
+    "cta_guidance": "Close with the most relevant product action for the audience and screen.",
+    "id": "feature_benefit",
+    "label": "Feature benefit",
+    "copy_guidance": "Explain the feature through the specific user benefit it creates, avoiding release-note language.",
+    "alt_text_guidance": "Describe the final social asset and the feature being shown."
+  }
+]
+
+Selected format guidance:
+Source safety checklist (source_safety_checklist)
+Copy: Write as a short practical checklist for a person deciding whether and how to make first contact safely.
+CTA: Close with a next step that matches the checklist, not a generic product slogan.
+Alt text: Describe the UI and the checklist context the asset is illustrating.
+
+Instructions:
+- Start from the editorial intent and reader need above. Treat screenshots as visual support, not the source of the idea.
+- Choose exactly one supporting screenshot from the provided candidates.
+- Use exactly the required content format and set `content_format` to that format id.
+- Check the prior 90 days of archived daily posts before you decide on the messaging angle.
+- The candidates were preselected from a ranked pool after excluding recent repeats of the same screenshot, screen, feature family, and overused template types wherever possible.
+- The candidate shortlist enforces topic-family and concept-key cooldowns when fresh candidates exist.
+- Opening hooks and CTA patterns are validated against recent archive cooldowns after drafting; choose a fresh hook and closing line.
+- A final editorial critic will score topic freshness, hook freshness, format novelty, audience specificity, concrete reader value, Hush Line relevance, CTA freshness, and safety/compliance before rendering.
+- Drafts below the critic threshold are rewritten once and then blocked if they still fail, so avoid generic or low-value copy on the first pass.
+- Let the selected editorial format shape the post structure, hook, CTA, and alt text. Do not write another generic screenshot tour.
+- Produce exactly one post for the requested date.
+- Do not talk about recent releases, recent merges, or product recency unless the prompt explicitly gives you that information.
+- Prefer the candidate that gives you the most distinct message from the recent archive, not just the highest-ranked familiar topic.
+- Match the copy to the candidate audience scope. Public screens should read public-facing. Recipient-shared screens should read like recipient workflows. Admin-only screens must clearly say admin or team context.
+- Tailor the message to real Hush Line users and use cases, not generic product copy.
+- Headline and subtext should be concise and straightforward.
+- Do not use terms like pings, outside signal, minimum outside signal, case file, surface, frictionless, operationalize, leverage, unlock, or streamline.
+- If you choose a notification screenshot, explain the user choice plainly: simple notifications, Hush Line inbox, email notifications, and/or encrypted tip contents in email.
+- Each network copy should say the same core thing in a native way, not copy-paste the same sentence three times.
+- The alt text should describe the final image asset, not just the raw UI screenshot.
+- Set `source_pr_numbers` to an empty array unless the prompt explicitly provides PR numbers to cite.
+
+Return strict JSON matching the schema.
+Keep the headline under 48 characters and the supporting line under 85. The format only shapes the writing. Never mention standards, slogans, or format labels. Do not use an unrelated safety tip as the hook.
+Use this single assigned story. Inspect the screenshot. Open with the reader's situation, then show one specific action and why it helps. Write original copy. Do not quote the brief.
+The graphic and EACH caption must include one listed anchor and explicitly name Super User or admin if applicable.
+{"slug":"guest-directory-attorneys","audience":"Visitor","need":"I want to find a lawyer in my country before deciding whether to disclose anything.","example":"I have a question about what I can share. Where can I look for a lawyer first? Open Attorneys, select Show Filters and choose a country. A listing alone doesn't establish a lawyer-client relationship.","anchors":["attorneys","lawyer"]}
+
+Candidate screenshots:
+Candidate 1
+file: guest/guest-directory-attorneys-desktop-light-fold.png
+topic_family: directory
+concept_key: guest-directory-attorneys
+content_key: guest-directory-attorneys
+title: Directory • Attorneys
+route: /directory
+session: guest
+audience_scope: public
+copy_brief: Visitor — I want to find a lawyer in my country before deciding whether to disclose anything. — I have a question about what I can share. Where can I look for a lawyer first? Open Attorneys, select Show Filters and choose a country. A listing alone doesn't establish a lawyer-client relationship.
+viewport: desktop
+theme: light
+screen_key: guest-directory-attorneys
+absolute_path: /Volumes/Storage B/hushline-dev/projects/feature-screenshots/v0.7.38/guest/guest-directory-attorneys-desktop-light-fold.png
+
+Read planning context from: previous-posts/2026-12-21/context.json
+Write the finished plan JSON to: previous-posts/2026-12-21/plan.json
+
+Output requirements:
+- Write valid JSON only to the target file.
+- Do not write markdown fences.
+- Use exactly this JSON schema:
+{
+  "additionalProperties": false,
+  "properties": {
+    "date": {
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "type": "string"
+    },
+    "post": {
+      "additionalProperties": false,
+      "properties": {
+        "content_key": {
+          "type": "string"
+        },
+        "content_format": {
+          "enum": [
+            "source_safety_checklist",
+            "recipient_playbook",
+            "iso_37002_principle",
+            "mistake_to_avoid",
+            "myth_vs_reality",
+            "workflow_teardown",
+            "design_principle",
+            "feature_benefit"
+          ],
+          "type": "string"
+        },
+        "headline": {
+          "type": "string"
+        },
+        "image_alt_text": {
+          "type": "string"
+        },
+        "planned_date": {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "type": "string"
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "screenshot_file": {
+          "type": "string"
+        },
+        "slot": {
+          "type": "string"
+        },
+        "social": {
+          "additionalProperties": false,
+          "properties": {
+            "bluesky": {
+              "type": "string"
+            },
+            "linkedin": {
+              "type": "string"
+            },
+            "mastodon": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "linkedin",
+            "mastodon",
+            "bluesky"
+          ],
+          "type": "object"
+        },
+        "source_pr_numbers": {
+          "items": {
+            "type": "integer"
+          },
+          "type": "array"
+        },
+        "subtext": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "slot",
+        "planned_date",
+        "screenshot_file",
+        "content_key",
+        "content_format",
+        "headline",
+        "subtext",
+        "image_alt_text",
+        "social",
+        "rationale",
+        "source_pr_numbers"
+      ],
+      "type": "object"
+    },
+    "summary": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "date",
+    "summary",
+    "post"
+  ],
+  "type": "object"
+}
+
+Execution requirements:
+- Use exactly one of the provided screenshots.
+- Do not render images yourself.
+- Do not mention recent release timing, recent PRs, or recency-based product claims unless the prompt explicitly includes that evidence.
+- Use `source_pr_numbers: []` unless the prompt explicitly gives you PR numbers to cite.
+- If the chosen candidate has audience_scope `admin-only`, make that admin audience explicit in the copy.
