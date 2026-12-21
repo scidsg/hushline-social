@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-21",
+  "weekday": "monday",
+  "publish_mode": "text",
+  "source": "CBS News",
+  "title": "Feds shut down New York adult daycare program, citing fraud",
+  "article_url": "https://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/",
+  "article_description": "Social adult daycares offer meals, personal care, social activities and other assistance. A CBS News investigation found dozens packed into one neighborhood in Queens, leading to questions. Now, a federal agency is ending the program.",
+  "article_image_url": "",
+  "article_published_at": "2026-12-21T18:37:05.000Z",
+  "relevance_score": 8,
+  "article_angle": "enforcement",
+  "content_key": "weekly-news-cbs-news-feds-shut-down-new-york-adult-daycare-program-citing-fraud",
+  "headline": "Whistleblower-related reporting from CBS News",
+  "subtext": "CBS News reports: Feds shut down New York adult daycare program, citing fraud",
+  "social": {
+    "bluesky": "Feds shut down New York adult daycare program, citing fraud.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Feds shut down New York adult daycare program, citing fraud.\n\nSocial adult daycares offer meals, personal care, social activities and other assistance. A CBS News investigation found dozens packed into one neighborhood in Queens, leading to questions. Now, a federal agency is...\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/\n\nGive sources a safer way to make first contact. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Feds shut down New York adult daycare program, citing fraud.\n\nOversight depends on people being able to bring evidence forward safely.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}

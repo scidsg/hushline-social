@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-21
+Publish mode: text
+Source: CBS News
+Article URL: https://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/
+Content key: weekly-news-cbs-news-feds-shut-down-new-york-adult-daycare-program-citing-fraud
+Headline: Whistleblower-related reporting from CBS News
+Subtext: CBS News reports: Feds shut down New York adult daycare program, citing fraud
+
+Social post copy
+
+LinkedIn (483/3000)
+Feds shut down New York adult daycare program, citing fraud.
+
+Social adult daycares offer meals, personal care, social activities and other assistance. A CBS News investigation found dozens packed into one neighborhood in Queens, leading to questions. Now, a federal agency is...
+
+Read the article from CBS News
+https://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/
+
+Give sources a safer way to make first contact. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (290/500)
+Feds shut down New York adult daycare program, citing fraud.
+
+Oversight depends on people being able to bring evidence forward safely.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (216/300)
+Feds shut down New York adult daycare program, citing fraud.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/
+
+Sign up for Hush Line at https://hushline.app.
