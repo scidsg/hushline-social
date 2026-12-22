@@ -1,0 +1,31 @@
+Slot: tuesday
+Planned date: 2026-12-22
+Template: hushline-daily-desktop-template-2.html
+Screenshot: /Volumes/Storage B/hushline-dev/projects/feature-screenshots/v0.7.38/artvandelay/auth-artvandelay-settings-auth-desktop-light-fold.png
+Content key: auth-artvandelay-settings-auth
+Headline: Add an authenticator to your sign-in
+Subtext: Open Authentication and choose Add Authenticator App to require a second step.
+
+Image alt text
+Graphic headed ‘Add an authenticator to your sign-in’ above the Hush Line Authentication settings screen. Authentication is selected in the settings menu. The main panel shows Change Username, Multi-Factor Authentication with Add Authenticator App and Manage security keys and recovery codes, then Change Password with Old Password and New Password fields and a Change Password button.
+
+Social post copy
+
+LinkedIn (516/3000)
+Before you finish today’s account review, you decide the next Hush Line sign-in should require more than a password.
+
+Open Settings > Authentication. Under Multi-Factor Authentication, choose Add Authenticator App. Complete the setup for your authenticator so the login has a second step the next time you sign in.
+
+This is a choice for the account holder; it does not change how sources send tips or require them to create an account.
+
+Set up the authenticator, then verify the second step during your next sign-in.
+
+Mastodon (409/500)
+You are reviewing your Hush Line login and want the next sign-in to require more than a password.
+
+Open Settings > Authentication. Under Multi-Factor Authentication, choose Add Authenticator App and complete setup for your authenticator. The next sign-in then has a second step.
+
+This changes the account holder’s login, not how sources send tips. Set it up, then verify the second step when you next sign in.
+
+Bluesky (276/300)
+Want your next Hush Line sign-in to require more than a password? Open Settings > Authentication and choose Add Authenticator App. Complete setup for your authenticator, then verify the second step the next time you sign in. This changes your login, not how sources send tips.
