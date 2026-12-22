@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-22
+Publish mode: text
+Source: CBS News
+Article URL: https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/
+Content key: weekly-news-cbs-news-ford-sued-by-families-of-students-who-died-due-to-carbon-monoxide-leak
+Headline: Whistleblower-related reporting from CBS News
+Subtext: CBS News reports: Ford sued by families of students who died due to carbon monoxide leak
+
+Social post copy
+
+LinkedIn (425/3000)
+Ford sued by families of students who died due to carbon monoxide leak.
+
+The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/
+
+Make your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (271/500)
+Ford sued by families of students who died due to carbon monoxide leak.
+
+Source protection starts before publication.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (225/300)
+Ford sued by families of students who died due to carbon monoxide leak.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/
+
+Sign up for Hush Line at https://hushline.app.

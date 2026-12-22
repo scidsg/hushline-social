@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-22",
+  "weekday": "tuesday",
+  "publish_mode": "text",
+  "source": "CBS News",
+  "title": "Ford sued by families of students who died due to carbon monoxide leak",
+  "article_url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
+  "article_description": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
+  "article_image_url": "",
+  "article_published_at": "2026-12-22T17:34:14.000Z",
+  "relevance_score": 15,
+  "article_angle": "source-protection",
+  "content_key": "weekly-news-cbs-news-ford-sued-by-families-of-students-who-died-due-to-carbon-monoxide-leak",
+  "headline": "Whistleblower-related reporting from CBS News",
+  "subtext": "CBS News reports: Ford sued by families of students who died due to carbon monoxide leak",
+  "social": {
+    "bluesky": "Ford sued by families of students who died due to carbon monoxide leak.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Ford sued by families of students who died due to carbon monoxide leak.\n\nThe lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/\n\nMake your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Ford sued by families of students who died due to carbon monoxide leak.\n\nSource protection starts before publication.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
