@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-22
+Publish mode: text
+Source: The New York Times
+Article URL: https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html
+Content key: weekly-news-the-new-york-times-cambridge-asks-chancellor-to-step-back-amid-misconduct-investigat
+Headline: Whistleblower-related reporting from The New York Times
+Subtext: The New York Times reports: Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation
+
+Social post copy
+
+LinkedIn (444/3000)
+Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation.
+
+Chris Smith, who holds the largely ceremonial position of chancellor at the prestigious British university, has denied accusations of sexual misconduct.
+
+Read the article from The New York Times
+https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html
+
+Make your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (307/500)
+Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation.
+
+Oversight depends on people being able to bring evidence forward safely.
+
+Read the article from The New York Times
+https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (233/300)
+Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation.
+
+Read the article from The New York Times
+https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html
+
+Sign up for Hush Line at https://hushline.app.
