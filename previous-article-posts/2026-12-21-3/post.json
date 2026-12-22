@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-21",
+  "weekday": "monday",
+  "publish_mode": "text",
+  "source": "BBC News",
+  "title": "SpaceX successfully catches booster after Starship rocket launch",
+  "article_url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+  "article_description": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+  "article_image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
+  "article_published_at": "2026-12-21T22:13:31.000Z",
+  "relevance_score": 8,
+  "article_angle": "source-protection",
+  "content_key": "weekly-news-bbc-news-spacex-successfully-catches-booster-after-starship-rocket-launch",
+  "headline": "Whistleblower-related reporting from BBC News",
+  "subtext": "BBC News reports: SpaceX successfully catches booster after Starship rocket launch",
+  "social": {
+    "bluesky": "SpaceX successfully catches booster after Starship rocket launch.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "SpaceX successfully catches booster after Starship rocket launch.\n\nThe launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss\n\nGive sources a safer way to make first contact. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "SpaceX successfully catches booster after Starship rocket launch.\n\nSource protection starts before publication.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
