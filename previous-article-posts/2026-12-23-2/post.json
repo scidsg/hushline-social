@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-23",
+  "weekday": "wednesday",
+  "publish_mode": "text",
+  "source": "CBS News",
+  "title": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
+  "article_url": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
+  "article_description": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
+  "article_image_url": "",
+  "article_published_at": "2026-12-23T09:46:00.000Z",
+  "relevance_score": 8,
+  "article_angle": "accountability",
+  "content_key": "weekly-news-cbs-news-rep-raskin-puts-maga-insiders-on-notice-ahead-of-dem-probes",
+  "headline": "Whistleblower-related reporting from CBS News",
+  "subtext": "CBS News reports: Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
+  "social": {
+    "bluesky": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes.\n\nAs Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\".\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/\n\nGive people a way to reach you with sensitive information. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes.\n\nAccountability reporting needs a safe enough way to make contact.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
