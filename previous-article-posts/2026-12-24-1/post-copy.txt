@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-24
+Publish mode: text
+Source: The Guardian
+Article URL: https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules
+Content key: weekly-news-the-guardian-trump-administration-to-scrap-rules-around-preventing-methane-emissions
+Headline: Whistleblower-related reporting from The Guardian
+Subtext: The Guardian reports: Trump administration to scrap rules around preventing methane emissions
+
+Social post copy
+
+LinkedIn (494/3000)
+Trump administration to scrap rules around preventing methane emissions.
+
+EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of...
+
+Read the article from The Guardian
+https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules
+
+Set up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (301/500)
+Trump administration to scrap rules around preventing methane emissions.
+
+Policy changes decide whether people can report harm safely.
+
+Read the article from The Guardian
+https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (239/300)
+Trump administration to scrap rules around preventing methane emissions.
+
+Read the article from The Guardian
+https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules
+
+Sign up for Hush Line at https://hushline.app.

@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-24",
+  "weekday": "thursday",
+  "publish_mode": "text",
+  "source": "The Guardian",
+  "title": "Trump administration to scrap rules around preventing methane emissions",
+  "article_url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+  "article_description": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewing from just a small number of oil and gas operators. Trump’s Environmental Protection Agency (EPA) has proposed abolishing the methane super emitter program , put in place under Joe Biden’s administration as a way for third parties to identify methane leaks and for oil and gas companies to investigate these leaks within five days. Continue reading...",
+  "article_image_url": "",
+  "article_published_at": "2026-12-24T13:00:25.000Z",
+  "relevance_score": 11,
+  "article_angle": "policy",
+  "content_key": "weekly-news-the-guardian-trump-administration-to-scrap-rules-around-preventing-methane-emissions",
+  "headline": "Whistleblower-related reporting from The Guardian",
+  "subtext": "The Guardian reports: Trump administration to scrap rules around preventing methane emissions",
+  "social": {
+    "bluesky": "Trump administration to scrap rules around preventing methane emissions.\n\nRead the article from The Guardian\nhttps://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Trump administration to scrap rules around preventing methane emissions.\n\nEPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of...\n\nRead the article from The Guardian\nhttps://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules\n\nSet up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Trump administration to scrap rules around preventing methane emissions.\n\nPolicy changes decide whether people can report harm safely.\n\nRead the article from The Guardian\nhttps://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
