@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-28",
+  "weekday": "monday",
+  "publish_mode": "text",
+  "source": "CBS News",
+  "title": "Minnesota DHS employee sues, says she was investigated over fraud concerns",
+  "article_url": "https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/",
+  "article_description": "Faye Bernstein says she began raising concerns about fraud at the Minnesota Department of Human Services in 2019 and was retaliated against. Her lawsuit became public over the weekend.",
+  "article_image_url": "",
+  "article_published_at": "2026-12-28T16:08:41.000Z",
+  "relevance_score": 24,
+  "article_angle": "retaliation",
+  "content_key": "weekly-news-cbs-news-minnesota-dhs-employee-sues-says-she-was-investigated-over-fraud-concerns",
+  "headline": "Whistleblower-related reporting from CBS News",
+  "subtext": "CBS News reports: Minnesota DHS employee sues, says she was investigated over fraud concerns",
+  "social": {
+    "bluesky": "Minnesota DHS employee sues, says she was investigated over fraud concerns.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Minnesota DHS employee sues, says she was investigated over fraud concerns.\n\nFaye Bernstein says she began raising concerns about fraud at the Minnesota Department of Human Services in 2019 and was retaliated against. Her lawsuit became public over the weekend.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/\n\nSet up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Minnesota DHS employee sues, says she was investigated over fraud concerns.\n\nRetaliation is why safer first contact matters.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}

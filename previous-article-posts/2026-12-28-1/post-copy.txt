@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-28
+Publish mode: text
+Source: CBS News
+Article URL: https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/
+Content key: weekly-news-cbs-news-minnesota-dhs-employee-sues-says-she-was-investigated-over-fraud-concerns
+Headline: Whistleblower-related reporting from CBS News
+Subtext: CBS News reports: Minnesota DHS employee sues, says she was investigated over fraud concerns
+
+Social post copy
+
+LinkedIn (476/3000)
+Minnesota DHS employee sues, says she was investigated over fraud concerns.
+
+Faye Bernstein says she began raising concerns about fraud at the Minnesota Department of Human Services in 2019 and was retaliated against. Her lawsuit became public over the weekend.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/
+
+Set up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (297/500)
+Minnesota DHS employee sues, says she was investigated over fraud concerns.
+
+Retaliation is why safer first contact matters.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (248/300)
+Minnesota DHS employee sues, says she was investigated over fraud concerns.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/
+
+Sign up for Hush Line at https://hushline.app.
