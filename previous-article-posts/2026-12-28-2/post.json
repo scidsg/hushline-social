@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-28",
+  "weekday": "monday",
+  "publish_mode": "text",
+  "source": "CBS News",
+  "title": "Moon rocket moved to launch pad for fueling test",
+  "article_url": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/",
+  "article_description": "NASA will test redesigned seals in propellant feed lines that leaked during two earlier Artemis launches.",
+  "article_image_url": "",
+  "article_published_at": "2026-12-28T18:43:04.000Z",
+  "relevance_score": 8,
+  "article_angle": "source-protection",
+  "content_key": "weekly-news-cbs-news-moon-rocket-moved-to-launch-pad-for-fueling-test",
+  "headline": "Whistleblower-related reporting from CBS News",
+  "subtext": "CBS News reports: Moon rocket moved to launch pad for fueling test",
+  "social": {
+    "bluesky": "Moon rocket moved to launch pad for fueling test.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Moon rocket moved to launch pad for fueling test.\n\nNASA will test redesigned seals in propellant feed lines that leaked during two earlier Artemis launches.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/\n\nSet up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Moon rocket moved to launch pad for fueling test.\n\nSource protection starts before publication.\n\nRead the article from CBS News\nhttps://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}

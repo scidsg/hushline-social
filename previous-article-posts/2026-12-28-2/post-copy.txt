@@ -1,0 +1,38 @@
+Slot: weekly-news-article
+Planned date: 2026-12-28
+Publish mode: text
+Source: CBS News
+Article URL: https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/
+Content key: weekly-news-cbs-news-moon-rocket-moved-to-launch-pad-for-fueling-test
+Headline: Whistleblower-related reporting from CBS News
+Subtext: CBS News reports: Moon rocket moved to launch pad for fueling test
+
+Social post copy
+
+LinkedIn (338/3000)
+Moon rocket moved to launch pad for fueling test.
+
+NASA will test redesigned seals in propellant feed lines that leaked during two earlier Artemis launches.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/
+
+Set up a dedicated place to receive tips. Sign up for Hush Line at https://hushline.app.
+
+Mastodon (235/500)
+Moon rocket moved to launch pad for fueling test.
+
+Source protection starts before publication.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/
+
+Sign up for Hush Line at https://hushline.app.
+
+Bluesky (189/300)
+Moon rocket moved to launch pad for fueling test.
+
+Read the article from CBS News
+https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/
+
+Sign up for Hush Line at https://hushline.app.
