@@ -1,0 +1,26 @@
+{
+  "slot": "weekly-news-article",
+  "planned_date": "2026-12-30",
+  "weekday": "wednesday",
+  "publish_mode": "text",
+  "source": "BBC News",
+  "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+  "article_url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+  "article_description": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+  "article_image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
+  "article_published_at": "2026-12-30T15:32:19.000Z",
+  "relevance_score": 8,
+  "article_angle": "source-protection",
+  "content_key": "weekly-news-bbc-news-meta-ai-boss-apologises-for-using-slur-and-calling-humans-stupid-in-leaked-",
+  "headline": "Whistleblower-related reporting from BBC News",
+  "subtext": "BBC News reports: Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+  "social": {
+    "bluesky": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app.",
+    "linkedin": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio.\n\nAlexandr Wang apologised for his language and said his comments had been taken \"out of context\".\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss\n\nMake your tip line easy to find before someone needs it. Sign up for Hush Line at https://hushline.app.",
+    "mastodon": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio.\n\nSource protection starts before publication.\n\nRead the article from BBC News\nhttps://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss\n\nSign up for Hush Line at https://hushline.app."
+  },
+  "rationale": "Share one current, credible whistleblower-related news article and bring the call to action back to signing up for Hush Line.",
+  "audience_scope": "whistleblower-news",
+  "concept_key": "weekly-whistleblower-news-article",
+  "copy_brief": "Specific, story-led article-share copy with article link and Hush Line signup CTA."
+}
